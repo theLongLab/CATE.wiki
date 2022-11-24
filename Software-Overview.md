@@ -6,7 +6,8 @@ _Each function will be explained further in its separate section._
 
 Users will interact with CATE via the command line. They will enter the function they require with CATE’s proprietary properties file and in certain instances where needed a gene file containing the coordinates of the query regions to be analyzed. In each function's section, we explain and list out the different files and prerequisites that may be needed before their execution.
 
-If broken down CATE essentially has seven steps of execution from preparation to the final retrieval of results: These steps are as follows:
+If broken down CATE essentially has seven steps of execution from preparation to the final retrieval of results.
+These steps are as follows:
 
 1. Selection of the evolutionary test function to be executed.
 2. Selection of the calculation mode (Window/ Gene mode).
