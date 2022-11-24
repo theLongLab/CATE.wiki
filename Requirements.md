@@ -6,8 +6,8 @@
 * Intel/ AMD multicore processors tested.
 
 **Memory**
-* Minimum &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: 5GB
-* Recommend : 15GB
+* Minimum: 5GB
+* Recommended: 15GB
 
 **GPU**
 * Minimum: CUDA-enabled Nvidia GPU
