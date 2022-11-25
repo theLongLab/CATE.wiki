@@ -17,20 +17,30 @@ First, we will look at the simplest form of such a message, through the image be
 
 ![fig1](https://user-images.githubusercontent.com/55466094/203870472-e570c0e7-78cd-45a5-9892-343bacc63b00.png)
 
-As shown CATE's typical output can be divided into 5 sections. Let us look at sections 2, 3, 4, and 5 in a bit more detail to get a better understanding of what these messages mean.
+As shown CATE's typical output can be divided into 5 regions. Let us look at regions 2, 3, 4, and 5 in a bit more detail to get a better understanding of what these messages mean.
 
-**Section 2**
+**Region 2**
 
 ![fig2](https://user-images.githubusercontent.com/55466094/203878895-943149e7-2c76-469b-ba2a-ed4b9e7d3a5d.png)
 
-Section 2 describes the location of the output and intermediate folders. These are specified via the parameters file which we will look at later in the parameter file sections.
+Region 2 describes the location of the output and intermediate folders. These are specified via the parameters file which we will look at later in the parameter file sections.
 
 In the given example these folders already exist, if they do not CATE will automatically create them in the user-specified location. This will then be indicated by a folder-created message.
 
 In certain instances, CATE does not require an intermediate file. In such instances, its information will not be displayed.
 
-**Section 3**
+**Region 3**
 
 ![fig 3](https://user-images.githubusercontent.com/55466094/203879789-3f851169-bf11-4cbb-84a8-d49f7babedf3.png)
 
-Following section 2, Section 3 will indicate the details of the selected function. All function's using a CUDA GPU will have their names preceded by the statement _CUDA powered_.
+Following region 2, Region 3 will indicate the details of the selected function. All function's using a CUDA GPU will have their names preceded by the statement _CUDA powered_.
+
+**Region 4**
+
+![fig 4](https://user-images.githubusercontent.com/55466094/203914830-17de5eb0-4049-4a2c-9410-82e5fcf79fe5.png)
+
+Region 4 states the calculation type. It can take two main forms:
+1. FILE mode
+2. WINDOW mode
+
+For all tests FILE mode is available and, it will require a gene file. The intricacies of this file are discussed later on in this section's _Gene file_ and _Calculation mode_. For the neutrality test functions of Tajima’s D, Fu and Li's, Fay and Wu’s test statistics, and Fixation Index WINDOW mode is available.
