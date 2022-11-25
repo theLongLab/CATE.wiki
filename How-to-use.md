@@ -6,6 +6,8 @@ By reading this section the end user will know the following:
 3. What are CATE's CLI prompts and what do they mean?
 4. Understanding errors and how to solve them.
 
+Before we dive into the functions we will start off by making ourselves familiar with CATE's prompts and other end-user information.
+
 ***
 ## Understanding CLI messages
 
