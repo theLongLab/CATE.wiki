@@ -45,6 +45,8 @@ Region 4 states the calculation type. It can take two main forms:
 
 For all tests FILE mode is available and, it will require a gene file. The intricacies of this file are discussed later on in this section's _Gene file_ and _Calculation mode_. For the neutrality test functions of Tajima’s D, Fu and Li's, Fay and Wu’s test statistics, and Fixation Index WINDOW mode is available.
 
+In the example above FILE mode was used, therefore, CATE shows the location of the gene file being read. If it was window mode it will state that the calculation mode is WINDOW and the window and step size.
+
 **Region 5**
 
 ![fig 5](https://user-images.githubusercontent.com/55466094/203917222-5933e4da-0a5d-40dc-9e0f-ac23c2fd0cfb.png)
