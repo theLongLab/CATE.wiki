@@ -27,4 +27,8 @@ In the given example these folders already exist, if they do not CATE will autom
 
 In certain instances, CATE does not require an intermediate file. In such instances, its information will not be displayed.
 
+**Section 3**
 
+![fig 3](https://user-images.githubusercontent.com/55466094/203879789-3f851169-bf11-4cbb-84a8-d49f7babedf3.png)
+
+Following section 2, Section 3 will indicate the details of the selected function. All function's using a CUDA GPU will have their names preceded by the statement _CUDA powered_.
