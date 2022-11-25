@@ -15,14 +15,16 @@ First, we will look at the simplest form of such a message, through the image be
 
 ![fig1](https://user-images.githubusercontent.com/55466094/203870472-e570c0e7-78cd-45a5-9892-343bacc63b00.png)
 
-As shown CATE's typical output can be divided into 5 sections. Let us look at sections 2, 4, and 5 in a bit more detail.
+As shown CATE's typical output can be divided into 5 sections. Let us look at sections 2, 4, and 5 in a bit more detail to get a better understanding of what these messages mean.
 
 **Section 2**
 
-![wiki](https://user-images.githubusercontent.com/55466094/203878068-0fe12e99-8516-4de7-b697-151f78ff85ab.png)
+![fig2](https://user-images.githubusercontent.com/55466094/203878895-943149e7-2c76-469b-ba2a-ed4b9e7d3a5d.png)
 
 Section 2 describes the location of the output and intermediate folders. These are specified via the parameters file which will look at later in the parameter file sections.
 
-In the given example these folders already exist, if they do not CATE will automatically create them in the user-specified location. This will be then indicated by a folder-created message.
+In the given example these folders already exist, if they do not CATE will automatically create them in the user-specified location. This will then be indicated by a folder-created message.
+
+In certain instances, CATE does not require an intermediate file. In such instances, its information will not be displayed.
 
 
