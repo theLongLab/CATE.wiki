@@ -21,7 +21,7 @@ As shown CATE's typical output can be divided into 5 sections. Let us look at se
 
 ![fig2](https://user-images.githubusercontent.com/55466094/203878895-943149e7-2c76-469b-ba2a-ed4b9e7d3a5d.png)
 
-Section 2 describes the location of the output and intermediate folders. These are specified via the parameters file which will look at later in the parameter file sections.
+Section 2 describes the location of the output and intermediate folders. These are specified via the parameters file which we will look at later in the parameter file sections.
 
 In the given example these folders already exist, if they do not CATE will automatically create them in the user-specified location. This will then be indicated by a folder-created message.
 
