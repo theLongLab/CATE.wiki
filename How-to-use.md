@@ -44,3 +44,9 @@ Region 4 states the calculation type. It can take two main forms:
 2. WINDOW mode
 
 For all tests FILE mode is available and, it will require a gene file. The intricacies of this file are discussed later on in this section's _Gene file_ and _Calculation mode_. For the neutrality test functions of Tajima’s D, Fu and Li's, Fay and Wu’s test statistics, and Fixation Index WINDOW mode is available.
+
+**Region 5**
+
+![fig 5](https://user-images.githubusercontent.com/55466094/203917222-5933e4da-0a5d-40dc-9e0f-ac23c2fd0cfb.png)
+
+Before the execution of the selected function's statistics, CATE will display the details of the user-specified GPU device. This serves two purposes. One, the user will know the details of the selected device enabling them to confirm that the correct device was selected. Second, it will help the user understand if CATE is communicating properly with the GPU.
