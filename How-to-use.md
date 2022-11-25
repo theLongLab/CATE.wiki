@@ -7,7 +7,7 @@ By reading this section the end user will know the following:
 4. Understanding errors and how to solve them.
 
 ***
-### Understanding CLI messages
+## Understanding CLI messages
 
 CATE is designed to be executed through the command line and will run without any further input from the user. However, CATE will continue to provide the user with a series of messages updating the user on its progress and execution.
 
