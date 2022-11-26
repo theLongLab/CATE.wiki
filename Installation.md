@@ -29,4 +29,7 @@ Load the NVCC compiler:\
 Compile the code using:\
 `nvcc -std=c++17 *.cu *.cpp -o "CATE"`
 
+### Test run
 
+Try running the executable by typing, this will print the help menu:\
+`./CATE -h`
