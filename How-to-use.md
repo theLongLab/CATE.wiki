@@ -63,8 +63,4 @@ Before starting off looking into the functions we have one stop to make. This is
 
 ### Parameter file
 
-CATE has a proprietary parameters file. It is written in JSON format. The passing of parameters for specific functions into CATE will be done using this parameters file. A complete example of the [parameters.json](https://github.com/theLongLab/CATE/blob/main/parameters.json) file can be found in CATE's GitHub repository. We will discuss the required parameters that have to be added based on each function when we get to those functions. For now, let's keep in mind that this file exists.
-
-### Gene file
-
-
+CATE has a proprietary parameters file. It is written in JSON format. The passing of parameters for specific functions into CATE will be done using this parameters file. A complete example of the [parameters.json](https://github.com/theLongLab/CATE/blob/main/parameters.json) file can be found in CATE's GitHub repository. CATE also has a built-in function to automatically create a standard version of this file called _Print sample parameter file_. We will discuss the required parameters that have to be added to the parameter file based on each function when we get to those functions. For now, let's keep in mind that this file exists.
