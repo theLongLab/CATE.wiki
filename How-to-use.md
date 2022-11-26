@@ -54,3 +54,15 @@ In the example above FILE mode was used, therefore, CATE shows the location of t
 Before the execution of the selected function's statistics, CATE will display the details of the user-specified GPU device. This serves two purposes. One, the user will know the details of the selected device enabling them to confirm that the correct device was selected. Second, it will help the user understand if CATE is communicating properly with the GPU.
 
 The instance above is just an example of a typical CATE run cycle. These outputs will change and you will get error messages depending on your job parameters and the query being processed. In the following sub-sections of this "How to use" section, we will look at the execution of the different functions on CATE using various configurations and the meanings of the different outputs and error messages you might encounter.
+
+## Running the functions
+
+As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview) CATE has a series of 16 functions. Here will discuss how to execute all of them. We will start off with the simplest of functions being the helper functions followed by the most complimentary tools before moving on to the most important evolutionary test functions.
+
+Before starting off looking into the functions we have one stop to make. This is looking into CATE's parameter file and gene file and how to make them for yourself.
+
+### Parameter file
+
+
+
+
