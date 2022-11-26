@@ -57,12 +57,14 @@ The instance above is just an example of a typical CATE run cycle. These outputs
 
 ## Running the functions
 
-As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview) CATE has a series of 16 functions. Here will discuss how to execute all of them. We will start off with the simplest of functions being the helper functions followed by the most complimentary tools before moving on to the most important evolutionary test functions.
+As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview) CATE has a series of 16 functions. Here will discuss how to execute all of them one function at a time. We will start off with the simplest of functions, the helper functions followed by the complimentary tools before moving on to the most important of implementations, the evolutionary test functions.
 
 Before starting off looking into the functions we have one stop to make. This is looking into CATE's parameter file and gene file and how to make them for yourself.
 
 ### Parameter file
 
+CATE has a proprietary parameters file. It is written in JSON format. The passing of parameters for specific functions into CATE will be done using this parameters file. A complete example of the [parameters.json](https://github.com/theLongLab/CATE/blob/main/parameters.json) file can be found in CATE's GitHub repository. We will discuss the required parameters that have to be added based on each function when we get to those functions. For now, let's keep in mind that this file exists.
 
+### Gene file
 
 
