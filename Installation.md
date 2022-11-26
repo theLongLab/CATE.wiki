@@ -31,5 +31,5 @@ Compile the code using:\
 
 ### Test run
 
-Try running the executable by typing, this will print the help menu:\
+Try running the executable by typing the following (this will print the help menu):\
 `./CATE -h`
