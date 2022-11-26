@@ -82,4 +82,4 @@ So if we want to analyze the region of the Cystatin C (CST3) protein situated in
 
 _Note it is advised to not use any form of spaces in the gene file other than the tab delimitations to separate the column._
 
-The next query region's information will occupy the next line. In this manner, you can specify an unlimited list of regions to be analyzed by CATE. A [sample gene list file](https://github.com/theLongLab/CATE/blob/main/Testing/Gene_List/chromosome_01/list.txt) is provided in CATE's GitHub repository.
+The next query region's information will occupy the next line. In this manner, you can specify an unlimited list of regions to be analyzed by CATE. A [sample gene list file](https://github.com/theLongLab/CATE/blob/main/Testing/Gene_List/chromosome_01/list.txt) used to analyze all known regions of Chromosome 1 in the Human Genome built according to Genome Reference Consortium Human Build 37 (GRCh37) is provided in CATE's GitHub repository.
