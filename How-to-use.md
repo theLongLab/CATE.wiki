@@ -64,3 +64,22 @@ Before starting off looking into the functions we have one stop to make. This is
 ### Parameter file
 
 CATE has a proprietary parameters file. It is written in JSON format. The passing of parameters for specific functions into CATE will be done using this parameters file. A complete example of the [parameters.json](https://github.com/theLongLab/CATE/blob/main/parameters.json) file can be found in CATE's GitHub repository. CATE also has a built-in function to automatically create a standard version of this file called _Print sample parameter file_. We will discuss the required parameters that have to be added to the parameter file based on each function when we get to those functions. For now, let's keep in mind that this file exists.
+
+### Gene file
+
+The gene file is a tab-deliminated text file. In its most basic form, it will consist of two columns. The gene file is used to tell CATE what regions of the genome to analyze.
+
+The information retained in the two columns is as follows:
+1. Column 1: The gene/ query region's names
+2. Column 2: The coordinates/ positions of the query regions in genomic space.
+
+**Column 1** is simple enough, it can be something as simple as "gene_1".
+
+**Column 2** is slightly more tricky. It will contain information regarding the query region's chromosome and start and stop positions based on base pairs. This information is separated using colons (:). 
+
+So if we want to analyze the region of the Cystatin C (CST3) protein situated in chromosome 20 between the positions of 23,626,706 and 23,638,473 base pairs it would be written in our gene file as:
+* CST3&nbsp;&nbsp;&nbsp;&nbsp;20:23626706:23638473
+
+_Note it is advised to not use any form of spaces in the gene file other than the tab delimitations to separate the column._
+
+The next query region's information will occupy the next line. In this manner, you can specify an unlimited list of regions to be analyzed by CATE.
