@@ -2,7 +2,7 @@
 
 By reading this section the end user will know the following:
 1. How to execute each function of CATE.
-2. How to prepare the prerequisites that specific functions might need. 
+2. How to prepare the prerequisites' that a specific function might need. 
 3. What are CATE's CLI prompts and what do they mean?
 4. Understanding errors and how to solve them.
 
