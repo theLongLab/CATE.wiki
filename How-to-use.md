@@ -86,7 +86,7 @@ The next query region's information will occupy the next line. In this manner, y
 
 ### General parameters
 
-If you have already looked at one of the [parameters files](https://github.com/theLongLab/CATE/blob/main/parameters.json) in our repository, there will be some parameters that will be used by pretty much all the functions, maybe except the helper functions.
+If you have already looked at one of the [parameters files](https://github.com/theLongLab/CATE/blob/main/parameters.json) in our repository, you will have noticed that there are some parameters that will be common to pretty much all the functions, maybe except the helper functions.
 
 We'll look at these parameters now:
 
