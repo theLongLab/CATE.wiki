@@ -113,7 +113,13 @@ This parameter specifies the number of sets of chromosomes present in an organis
 
 ***
 
-And finally, we are ready to dive into the execution of the functions. In this section, we will first look at how each function is executed in the command line. This is usually the easiest to understand because it is usually just the function's argument followed by the location of our parameters.json file's location.
+And finally, we are ready to dive into the execution of the functions. 
+\
+In this section, we will first look at what each function does and how each function is executed in the command line. This is usually the easiest to understand because it is usually just the function's argument followed by the location of our parameters.json file's location. Where needed we will provide snippets of outputs that we feel are important.
+
+For all of these, we assume that our CATE executable is named simply "CATE".
+
+**CATE's functions are NOT caSe-sEnsitive.**
 
 But as we have been told this alone is not enough. We will then, where needed look at what prerequisites are needed and how they can be prepared before function execution can actually be done.
 
@@ -121,4 +127,24 @@ But as we have been told this alone is not enough. We will then, where needed lo
 
 Let us start off with the simplest of functions that require only the function's argument to run. This is a very good place to start.
 
+#### Help menu
+
+The "Help menu" function prints CATE's current help menu. It will contain a detailed list of all of CATE's functions that are currently available including their arguments for execution and the literature from which they have been adopted. It will also state the various features available in CATE as well as how to use each function and activate features.  
+
+Function execution:
+\
+`./CATE -h` or `./CATE --help`
+
 #### CUDA device list
+
+The "CUDA device list" function lists all available CUDA devices that are present in the current system. From this list, the user can get the "CUDA Device ID" to configure the parameter file in CATE. This is listed as **GPU number** as shown in the sample output below.
+
+Function execution:
+\
+`./CATE -c` or `./CATE --cuda`
+
+Sample output:
+
+![devices](https://user-images.githubusercontent.com/55466094/204709066-a10a5182-042b-4a52-b2cd-82552eb3619b.png)
+
+If there is more than one CUDA device they will be listed sequentially.
