@@ -83,3 +83,29 @@ So if we want to analyze the region of the Cystatin C (CST3) protein situated in
 _Note it is advised to not use any form of spaces in the gene file other than the tab delimitations to separate the column._
 
 The next query region's information will occupy the next line. In this manner, you can specify an unlimited list of regions to be analyzed by CATE. A [sample gene list file](https://github.com/theLongLab/CATE/blob/main/Testing/Gene_List/chromosome_01/list.txt) used to analyze all known regions of Chromosome 1 in the Human Genome built according to Genome Reference Consortium Human Build 37 (GRCh37) is provided in CATE's GitHub repository.
+
+### General parameters
+
+If you have already looked at one of the [parameters files](https://github.com/theLongLab/CATE/blob/main/parameters.json) in our repository, there will be some parameters that will be used by pretty much all the functions, maybe except the helper functions.
+
+We'll look at these parameters now:
+
+`"CUDA Device ID"`
+
+This parameter specifies the CUDA device to be used. At present, CATE can only use one CUDA device at a time. If a system has more than one CUDA device the user can get the ID of the CUDA device they wish to be used by CATE and assign its ID via this parameter. If you do not know the ID of your CUDA device you can simply use CATE's, _CUDA device list_ function. By default, the CUDA device ID is zero (0).
+
+`"Input path"`
+
+This parameter specifies the location of CATE's **proprietary file structure**. CATE's file structure will be created using its _VCF splitter_ function.
+
+`"Output path"`
+
+This parameter specifies the location of the **directory **that specifies where the results of CATE will be written to.
+
+`"Intermediate path"`
+
+This parameter specifies the **directory **to which CATE's intermediatory data will be stored in. It is responsible for data that might be used during resuming of CATE after an unscheduled termination or to store data that might be used later on during the execution of a function.
+
+`"Ploidy"`
+
+This parameter specifies the number of sets of chromosomes present in an organism in the sample. For example, diploid organisms such as humans will have a ploidy of 2, and viruses that are haploid will have a ploidy of 1.
