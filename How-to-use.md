@@ -8,6 +8,8 @@ By reading this section the end user will know the following:
 
 Before we dive into the functions we will start off by making ourselves familiar with CATE's prompts and other end-user information.
 
+***
+
 ## Understanding CLI messages
 
 CATE is designed to be executed through the command line and will run without any further input from the user. However, CATE will continue to provide the user with a series of messages updating the user on its progress and execution.
@@ -108,3 +110,15 @@ This parameter specifies the **directory** to which CATE's intermediatory data w
 `"Ploidy"`
 
 This parameter specifies the number of sets of chromosomes present in an organism in the sample. For example, diploid organisms such as humans will have a ploidy of 2, and viruses that are haploid will have a ploidy of 1.
+
+***
+
+And finally, we are ready to dive into the execution of the functions. In this section, we will first look at how each function is executed in the command line. This is usually the easiest to understand because it is usually just the function's argument followed by the location of our parameters.json file's location.
+
+But as we have been told this alone is not enough. We will then, where needed look at what prerequisites are needed and how they can be prepared before function execution can actually be done.
+
+### Helper functions
+
+Let us start off with the simplest of functions that require only the function's argument to run. This is a very good place to start.
+
+#### CUDA device list
