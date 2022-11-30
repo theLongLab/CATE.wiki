@@ -8,7 +8,6 @@ By reading this section the end user will know the following:
 
 Before we dive into the functions we will start off by making ourselves familiar with CATE's prompts and other end-user information.
 
-***
 ## Understanding CLI messages
 
 CATE is designed to be executed through the command line and will run without any further input from the user. However, CATE will continue to provide the user with a series of messages updating the user on its progress and execution.
