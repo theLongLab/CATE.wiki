@@ -145,6 +145,6 @@ Function execution:
 
 Sample output:
 
-![devices](https://user-images.githubusercontent.com/55466094/204709066-a10a5182-042b-4a52-b2cd-82552eb3619b.png)
+![devices](https://user-images.githubusercontent.com/55466094/204711865-d8b9e50d-9e82-460e-9bf8-6ac72bde6f50.png)
 
 If there is more than one CUDA device they will be listed sequentially.
