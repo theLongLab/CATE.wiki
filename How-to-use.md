@@ -99,11 +99,11 @@ This parameter specifies the location of CATE's **proprietary file structure**. 
 
 `"Output path"`
 
-This parameter specifies the location of the **directory **that specifies where the results of CATE will be written to.
+This parameter specifies the location of the **directory** that specifies where the results of CATE will be written to.
 
 `"Intermediate path"`
 
-This parameter specifies the **directory **to which CATE's intermediatory data will be stored in. It is responsible for data that might be used during resuming of CATE after an unscheduled termination or to store data that might be used later on during the execution of a function.
+This parameter specifies the **directory** to which CATE's intermediatory data will be stored in. It is responsible for data that might be used during resuming of CATE after an unscheduled termination or to store data that might be used later on during the execution of a function.
 
 `"Ploidy"`
 
