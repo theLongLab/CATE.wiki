@@ -152,5 +152,3 @@ If there is more than one CUDA device they will be listed sequentially.
 This is also a good time to show that all successful program executions are indicated by the statement:
 \
 **Program has completed its run**.
-\
-If your job has been successfully completed by CATE, you will see this prompt at the end of the execution.
