@@ -148,7 +148,7 @@ Sample output:
 ![devices](https://user-images.githubusercontent.com/55466094/204711865-d8b9e50d-9e82-460e-9bf8-6ac72bde6f50.png)
 
 If there is more than one CUDA device they will be listed sequentially.
-\
+
 This is also a good time to show that all successful program executions are indicated by the statement:
 \
 **Program has completed its run**.
