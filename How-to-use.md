@@ -123,6 +123,8 @@ For all of these, we assume that our CATE executable is named simply "CATE".
 
 But as we have been told this alone is not enough. We will then, where needed look at what prerequisites are needed and how they can be prepared before function execution can actually be done.
 
+***
+
 ### Helper functions
 
 Let us start off with the simplest of functions that require only the function's argument to run. This is a very good place to start.
