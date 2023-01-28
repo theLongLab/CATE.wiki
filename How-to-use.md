@@ -6,7 +6,7 @@ By reading this section the end user will know the following:
 3. What are CATE's CLI prompts and what do they mean?
 4. Understanding errors and how to solve them.
 
-Before we dive into the functions we will start off by making ourselves familiar with CATE's prompts and other end-user information.
+Before we dive into the functions we will start by making ourselves familiar with CATE's prompts and other end-user information.
 
 ***
 
@@ -46,7 +46,7 @@ Region 4 states the calculation type. It can take two main forms:
 
 For all tests FILE mode is available and, it will require a gene file. The intricacies of this file are discussed later on in this section's _Gene file_ and _Calculation mode_. For the neutrality test functions of Tajima’s D, Fu and Li's, Fay and Wu’s test statistics, and Fixation Index WINDOW mode is available.
 
-In the example above FILE mode was used, therefore, CATE shows the location of the gene file being read. If it was window mode it will state that the calculation mode is WINDOW and the window and step size.
+In the example above FILE, mode was used, therefore, CATE shows the location of the gene file being read. If it was window mode it will state that the calculation mode is WINDOW and the window and step size.
 
 **Region 5**
 
@@ -58,7 +58,7 @@ The instance above is just an example of a typical CATE run cycle. These outputs
 
 ## Running the functions
 
-As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview) CATE has a series of 16 functions. Here will discuss how to execute all of them one function at a time. We will start off with the simplest of functions, the helper functions followed by the complimentary tools before moving on to the most important of implementations, the evolutionary test functions.
+As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview), CATE has 16 functions. Here will discuss how to execute all of them one function at a time. We will start with the simplest of functions, the helper functions followed by the complimentary tools before moving on to the most important of implementations, the evolutionary test functions.
 
 Before starting off looking into the functions we have one stop to make. This is looking into CATE's parameter file and gene file and how to make them for yourself.
 
@@ -68,11 +68,11 @@ CATE has a proprietary parameters file. It is written in JSON format. The passin
 
 ### Gene file
 
-The gene file is a tab-deliminated text file. In its most basic form, it will consist of two columns. The gene file is used to tell CATE what regions of the genome to analyze.
+The gene file is a tab-delimited text file. In its most basic form, it will consist of two columns. The gene file is used to tell CATE what regions of the genome to analyze.
 
 The information retained in the two columns is as follows:
-1. Column 1: The gene/ query region's names
-2. Column 2: The coordinates/ positions of the query regions in genomic space.
+1. Column 1: The gene/query region's names
+2. Column 2: The coordinates/positions of the query regions in genomic space.
 
 **Column 1** is simple enough, it can be something as simple as "gene_1".
 
@@ -87,7 +87,7 @@ The next query region's information will occupy the next line. In this manner, y
 
 ### General parameters
 
-If you have already looked at one of the [parameters files](https://github.com/theLongLab/CATE/blob/main/parameters.json) in our repository, you will have noticed that there are some parameters that will be common to pretty much all the functions, maybe except the helper functions.
+If you have already looked at one of the [parameters files](https://github.com/theLongLab/CATE/blob/main/parameters.json) in our repository, you will have noticed that some parameters will be common to pretty much all the functions, maybe except the helper functions.
 
 We'll look at these parameters now:
 
@@ -121,13 +121,13 @@ For all of these, we assume that our CATE executable is named simply "CATE".
 
 **CATE's functions' arguments are NOT caSe-sEnsitive.**
 
-But as we have been told this alone is not enough. We will then, where needed look at what prerequisites are needed and how they can be prepared before function execution can actually be done.
+But as we have been told this alone is not enough. We will then, where needed look at what prerequisites are needed and how they can be prepared before function execution can be done.
 
 ***
 
 ### Helper functions
 
-Let us start off with the simplest of functions that require only the function's argument to run. This is a very good place to start.
+Let us start with the simplest of functions that require only the function's argument to run. This is a very good place to start.
 
 #### Help menu
 
