@@ -58,7 +58,7 @@ The instance above is just an example of a typical CATE run cycle. These outputs
 
 ## Running the functions
 
-As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview), CATE has 16 functions. Here will discuss how to execute all of them one function at a time. We will start with the simplest of functions, the helper functions followed by the complimentary tools before moving on to the most important of implementations, the evolutionary test functions.
+As discussed in the [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview), CATE has 17 functions. Here will discuss how to execute all of them one function at a time. We will start with the simplest of functions, the helper functions followed by the complimentary tools before moving on to the most important of implementations, the evolutionary test functions.
 
 Before starting off looking into the functions we have one stop to make. This is looking into CATE's parameter file and gene file and how to make them for yourself.
 
@@ -154,3 +154,44 @@ If there is more than one CUDA device they will be listed sequentially.
 This is also a good time to show that all successful program executions are indicated by the statement:
 \
 **Program has completed its run**.
+
+***
+
+### Complimentary tools
+
+CATE's complimentary tools enable it to become a software suite for genomic data processing. These functions provide the user with some genomic data processing capabilities so that they are able to perform certain tasks without switching software.
+
+Here let us start with the most important of complimentary tools in CATE.
+
+#### VCF Splitter
+
+There is a very good reason as to why the VCF Splitter is CATE's most important function. CATE requires a very specific file structure to function. To create this file structure we use the VCF splitter tool. But first, let us learn a bit about what this file structure is.
+
+CATE functions by splitting a VCF file into segments. This allows us to overcome a major drawback that exists with the processing of large VCF files, sequential data access. Sequential data access is essentially reading a file one line at a time from the beginning till the desired data point is reached. Due to CATE's file structure and algorithms, it allows us to randomly access the file structure and data points on the VCF. A schematic overview of this file structure is shown below.
+
+![trim_ 2](https://user-images.githubusercontent.com/55466094/215883563-139045ab-a5da-4ebe-89b8-c1b8e73254c5.png)
+
+Now that we have a rough understanding of the importance of the file structure and what it looks like, lets see how we can create it.
+
+The VCF Splitter has two modes and we will look at them one at a time:
+
+1. CHR
+
+In the presence of a VCF with data on multiple chromosomes and data files for the samples, we must use the CHR mode before creating the segmented file structure using the CTSPLIT mode below. The CHR mode will split a large VCF containing multiple chromosomes into separate chromosomes and it will also extract only the GT columns information from the samples. This is because CTSPLIT needs only the GT column. So if you have a VCF file with more than one chromosome's data or with data on samples from multiple columns other than GT (check FORMAT column) or both then run the CHR mode first. It can also be used to extract variants by the number of reference or alternate allele information present.
+
+Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we file out the following parameters:
+
+`CUDA Device ID`  
+`Input path`  
+`Output path`  
+`Ploidy`  
+`Split mode: CHR`  
+`CHR individual summary`  
+`Split cores`  
+`Split SNPs per_time_CPU`  
+`Split SNPs per_time_GPU`  
+`Reference allele count`  
+`Alternate allele count`  
+
+2. CTSPLIT
+
