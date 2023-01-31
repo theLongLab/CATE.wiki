@@ -179,12 +179,9 @@ The VCF Splitter has two modes and we will look at them one at a time:
 
 In the presence of a VCF with data on multiple chromosomes and data files for the samples, we must use the CHR mode before creating the segmented file structure using the CTSPLIT mode below. The CHR mode will split a large VCF containing multiple chromosomes into separate chromosomes and it will also extract only the GT columns information from the samples. This is because CTSPLIT needs only the GT column. So if you have a VCF file with more than one chromosome's data or with data on samples from multiple columns other than GT (check FORMAT column) or both then run the CHR mode first. It can also be used to extract variants by the number of reference or alternate allele information present.
 
-Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we file out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
+Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we fill out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
 
-`CUDA Device ID`
-
-We use 
-  
+`CUDA Device ID`  
 `"Input path"`  
 `"Intermediate path"`  
 `"Output path"`  
