@@ -194,7 +194,7 @@ Since we have looked at the above parameters before, we won't go through them ag
 
 `"Split mode: CHR"`
 
-We will set the Split mode to CHR. This will tell CATE to execute this mode of the VCF Splitter function. 
+We will set the Split mode to **CHR**. This will tell CATE to execute this mode of the VCF Splitter function. 
 
 `"CHR individual summary"` 
 
