@@ -181,7 +181,7 @@ In the presence of a VCF with data on multiple chromosomes and data files for th
 
 Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we fill out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
 
-`CUDA Device ID`  
+`"CUDA Device ID"`  
 `"Input path"`  
 `"Intermediate path"`  
 `"Output path"`  
