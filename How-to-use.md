@@ -202,11 +202,29 @@ CHR individual summary can be either _Yes_ or _No_. CATE is able to provide a ra
 
 An [example](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CHR_individual_summary_sample.summary) of the file is present in CATE's GitHub repository. It shows the coverage by each individual with its ID for each chromosome that was present in the full VCF. There was information on 2 chromosomes in the original VCF.
 
-`"Split cores"`  
-`"Split SNPs per_time_CPU"`  
-`"Split SNPs per_time_GPU"`  
-`"Reference allele count"`  
-`"Alternate allele count"`  
+`"Split cores"`
+
+This will enable CATE to know how many CPU cores it will have access to when executing the VCF Splitter function.
+
+`"Split SNPs per_time_CPU"`
+
+This will enable CATE to know how many variants from the VCF file should be loaded into RAM at once.  
+_A good rule of thumb would be if you have a slower hard disk (for instance not a SSD) and a large RAM then set this to a high value for instance "500000", so that less time is spent between the program queueing the hard disk for access._
+
+`"Split SNPs per_time_GPU"`
+
+This will enable CATE to know how many variants from the RAM will be processed by the GPU at a time. Helps to prevent overloading of the GPU.  
+_We have tested this at about 100000_  
+
+`"Reference allele count"`
+
+This will enable CATE to know if variants should be filtered by the number of reference alleles.
+
+`"Alternate allele count"`
+
+This will enable CATE to know if variants should be filtered by the number of alternate alleles.
+
+_If the_ `"Reference allele count"` _and the_ `"Alternate allele count"` _are both set to 1 you can directly extract the SNPs for each chromosome._
 
 2. CTSPLIT
 
