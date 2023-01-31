@@ -179,19 +179,34 @@ The VCF Splitter has two modes and we will look at them one at a time:
 
 In the presence of a VCF with data on multiple chromosomes and data files for the samples, we must use the CHR mode before creating the segmented file structure using the CTSPLIT mode below. The CHR mode will split a large VCF containing multiple chromosomes into separate chromosomes and it will also extract only the GT columns information from the samples. This is because CTSPLIT needs only the GT column. So if you have a VCF file with more than one chromosome's data or with data on samples from multiple columns other than GT (check FORMAT column) or both then run the CHR mode first. It can also be used to extract variants by the number of reference or alternate allele information present.
 
-Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we file out the following parameters:
+Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we file out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
 
-`CUDA Device ID`  
-`Input path`  
-`Output path`  
-`Ploidy`  
-`Split mode: CHR`  
-`CHR individual summary`  
-`Split cores`  
-`Split SNPs per_time_CPU`  
-`Split SNPs per_time_GPU`  
-`Reference allele count`  
-`Alternate allele count`  
+`CUDA Device ID`
+
+We use 
+  
+`"Input path"`  
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+Since we have looked at the above parameters before, we won't go through them again. But let's look at the new ones below.
+
+`"Split mode: CHR"`
+
+We will set the Split mode to CHR. This will tell CATE to execute this mode of the VCF Splitter function. 
+
+`"CHR individual summary"` 
+
+CHR individual summary can be either _Yes_ or _No_. CATE is able to provide a ratio of coverage for each sample per chromosome. This will tell you the extent of allelic information present in each sample for a chromosome. This summary file will be created at the end of the program execution and will have a *.summary extension. 
+
+An [example](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CHR_individual_summary_sample.summary) of the file is present in CATE's GitHub repository. It shows the coverage by each individual with its ID for each chromosome that was present in the full VCF. There was information on 2 chromosomes in the original VCF.
+
+`"Split cores"`  
+`"Split SNPs per_time_CPU"`  
+`"Split SNPs per_time_GPU"`  
+`"Reference allele count"`  
+`"Alternate allele count"`  
 
 2. CTSPLIT
 
