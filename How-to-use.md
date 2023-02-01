@@ -245,15 +245,17 @@ Knowing what the CTSPLIT mode does let's see how we can set it up. We start with
 `"Intermediate path"`  
 `"Output path"`  
 `"Ploidy"`   
-
 `"Split cores"`   
 `"Split SNPs per_time_CPU"`   
-`"Split SNPs per_time_GPU"`   
+`"Split SNPs per_time_GPU"`  
+`"Reference allele count"`   
+`"Alternate allele count"` 
+
+Since we have looked at the above parameters before, we won't go through them again. In this instance, the input path can contain multiple VCFs. Now let's look at the new parameters below.
+ 
 `"Population file path"`   
 `"Sample_ID Column number"`   
-`"Population_ID Column number"`   
-`"Reference allele count"`   
-`"Alternate allele count"`   
+`"Population_ID Column number"`     
 `"SNP count per file"`   
 `"MAF frequency"`   
 `"Frequency logic"`   
