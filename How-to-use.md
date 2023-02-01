@@ -264,6 +264,24 @@ The `"Sample_ID Column number"` will refer to the column containing the IDs of t
 
 The `"Population_ID Column number"` will refer to the column containing the IDs of the populations that each sample belongs to and by the given [example](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CTSPLIT/sample_population_codes.tsv) this will be column 6. So the value will be 6.
   
-`"SNP count per file"`   
-`"MAF frequency"`   
-`"Frequency logic"`   
+`"SNP count per file"`
+
+This value will tell CATE the maximum number of filtered SNPs that will be present in a file segment.
+
+`"MAF frequency"`
+
+This value will tell CATE the MAF value with which to filter SNPs. If populations are present then each population's MAF will be determined separately.
+
+`"Frequency logic"`
+
+This can be either one of 5 comparison operators. They are as follows:
+* **=** equal
+* **\>** greater than set MAF
+* **<** less than set MAF
+* **\>=** greater than or equal to the set MAF 
+* **<=** less than or equal to the set MAF
+
+Function execution:   
+To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file
+
+`./CATE -svcf parameters.json` or `./CATE --splitvcf parameters.json`
