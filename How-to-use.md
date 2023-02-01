@@ -238,3 +238,22 @@ The information retained in the two columns is as follows:
 
 The purpose of the population file is to specify which samples belong to which population. Then CATE can carry out evolutionary tests by population. Every sample in the VCF file must have a population attached to it. Other than splitting the sample data by population this can also serve as an opportunity to even discard unwanted sample's data. Even so, the sample should be given a population ID and you can discard that folder later. If you want all the samples in a VCF to be in the same population simply assign them all the same ID in the population file.
 
+Knowing what the CTSPLIT mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we fill out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
+
+`"CUDA Device ID"`  
+`"Input path"`  
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`   
+
+`"Split cores"`   
+`"Split SNPs per_time_CPU"`   
+`"Split SNPs per_time_GPU"`   
+`"Population file path"`   
+`"Sample_ID Column number"`   
+`"Population_ID Column number"`   
+`"Reference allele count"`   
+`"Alternate allele count"`   
+`"SNP count per file"`   
+`"MAF frequency"`   
+`"Frequency logic"`   
