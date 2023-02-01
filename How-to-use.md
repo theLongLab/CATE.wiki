@@ -187,7 +187,7 @@ Knowing what the CHR mode does let's see how we can set it up. We start with the
 `"Output path"`  
 `"Ploidy"`
 
-Since we have looked at the above parameters before, we won't go through them again. But let's look at the new ones below.
+Since we have looked at the above parameters before, we won't go through them again. In this instance, the input path can contain multiple VCFs. Now let's look at the new parameters below.
 
 `"Split mode: CHR"`
 
@@ -223,5 +223,18 @@ This will enable CATE to know if variants should be filtered by the number of al
 
 _If the_ `"Reference allele count"` _and the_ `"Alternate allele count"` _are both set to 1 you can directly extract the SNPs for each chromosome._
 
+CATE will create a folder in the output directory by the VCF file name and the VCFs split by chromosome will be written into the folder. These VCFs names will be the chromosome. Finally, if the individual summary was selected then CATE will print the summary data into a *.summary file whose name will be the name of the input VCF.
+
 2. CTSPLIT
+
+The CTSPLIT mode will create CATE's unique file hierarchy. For this, the VCF file being processed must only have a single chromosome's data and only information on the GT column. This can be achieved using the CHR mode explained above. 
+
+Additionally, CTSPLIT requires a **population file**, which specifies the population of each sample in the VCF file. This is a tab-delimited file, which has to have a minimum of two columns and it is assumed that the columns have headings.
+
+The information retained in the two columns is as follows:
+
+**Column 1:** Sample ID, this column should contain all the IDs of the samples present in the VCF.   
+**Column 2:** Population ID, this column must have the name of the population the sample belongs to.
+
+The purpose of the population file is to specify which samples belong to which population. Then CATE can carry out evolutionary tests by population. Every sample in the VCF file must have a population attached to it. Other than splitting the sample data by population this can also serve as an opportunity to even discard unwanted sample's data. Even so, the sample should be given a population ID and you can discard that folder later. If you want all the samples in a VCF to be in the same population simply assign them all the same ID in the population file.
 
