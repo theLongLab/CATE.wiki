@@ -257,7 +257,8 @@ Since we have looked at the above parameters before, we won't go through them ag
 `"Sample_ID Column number"`   
 `"Population_ID Column number"`
 
-Let's look at these three parameters together as they all relate to the same thing, the population file. We use `"Population file path"` to specify the location of the aforementioned population file. A [sample of such a population file](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CTSPLIT/sample_population_codes.tsv) from the 1000 Genome Project is provided in CATE's repository.
+Let's look at these three parameters together as they all relate to the same thing, the population file.   
+We use `"Population file path"` to specify the location of the aforementioned population file. A [sample of such a population file](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CTSPLIT/sample_population_codes.tsv) from the 1000 Genome Project is provided in CATE's repository.
   
 `"SNP count per file"`   
 `"MAF frequency"`   
