@@ -197,7 +197,7 @@ We will set the Split mode to **CHR**. This will tell CATE to execute this mode 
 
 CHR individual summary can be either _Yes_ or _No_. CATE is able to provide a ratio of coverage for each sample per chromosome. This will tell you the extent of allelic information present in each sample for a chromosome. This summary file will be created at the end of the program execution and will have a *.summary extension. 
 
-An [example](https://github.com/theLongLab/CATE/blob/main/Example_data/VCF%20Splitter/CHR_individual_summary_sample.summary) of the file is present in CATE's GitHub repository. It shows the coverage by each individual with its ID for each chromosome that was present in the full VCF. There was information on 2 chromosomes in the original VCF.
+An [example](https://github.com/theLongLab/CATE/tree/main/Example_data/VCF%20Splitter/CHR) of the file is present in CATE's GitHub repository. It shows the coverage by each individual with its ID for each chromosome that was present in the full VCF. There was information on 2 chromosomes in the original VCF.
 
 `"Split cores"`
 
