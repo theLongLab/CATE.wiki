@@ -282,6 +282,6 @@ This can be either one of 5 comparison operators. They are as follows:
 * **<=** less than or equal to the set MAF
 
 Function execution:   
-To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file
+To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file.
 
 `./CATE -svcf parameters.json` or `./CATE --splitvcf parameters.json`
