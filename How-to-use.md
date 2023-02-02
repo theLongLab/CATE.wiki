@@ -282,8 +282,32 @@ This can be either one of 5 comparison operators. They are as follows:
 * `"<="` less than or equal to the set MAF.
 
 Function execution:   
-To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file.
+To execute the VCF Splitter we pass the argument below  followed by the location of the parameters.json file.
 
 `./CATE -svcf parameters.json` or `./CATE --splitvcf parameters.json`
 
 After you have made your segmented file structure you can directly move into the evolutionary analyses. But in this section let's finish looking at the rest of the complimentary tools.
+
+#### FASTA Split
+
+This function allows you to split a single FASTA file containing data on multiple sequences. It is **NOT** a GPU driven function. Therefore does not need an NVIDIA CUDA-capable GPU.
+
+
+FASTA Split requires the configuration of the following parameters:
+
+`"Output path"`
+
+The output path is to direct CATE to the output folder where all the split FASTA files will be written to. Each FASTA file's name will be the name of the sequence.
+
+`"Sequence"`
+
+You can extract a singular sequence by specifying the name of the sequence here. Or, to extract all the sequences present in the FASTA file simply configure it as `"All"`. CATE will then extract all the sequences present in the FASTA file.
+ 
+`"Raw FASTA file"`
+
+This parameter configures the location of the FASTA file to be split. Since this is a singular input it cannot be configured by the `"Input path"` parameter.
+
+Function execution:   
+To execute FASTA split we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -sfasta parameters.json` or `./CATE --splitfasta parameters.json`
