@@ -270,7 +270,7 @@ This value will tell CATE the maximum number of filtered SNPs that will be prese
 
 `"MAF frequency"`
 
-This value will tell CATE the MAF value with which to filter SNPs. If populations are present then each population's MAF will be determined separately.
+This value will tell CATE the MAF (Minor Allele Frequency) value with which to filter SNPs. If populations are present then each population's MAF will be determined separately.
 
 `"Frequency logic"`
 
