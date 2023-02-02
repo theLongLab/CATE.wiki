@@ -181,13 +181,16 @@ In the presence of a VCF with data on multiple chromosomes and data files for th
 
 Knowing what the CHR mode does let's see how we can set it up. We start with the configuration of the parameters.json file. Here we fill out the following parameters (you can always refer to the [sample parameter file](https://github.com/theLongLab/CATE/blob/main/parameters.json)):
 
-`"CUDA Device ID"`  
-`"Input path"`  
+`"CUDA Device ID"`   
 `"Intermediate path"`  
 `"Output path"`  
 `"Ploidy"`
 
 Since we have looked at the above parameters before, we won't go through them again. In this instance, the input path can contain multiple VCFs. Now let's look at the new parameters below.
+
+`"Input path"` 
+
+Folder with the location of the VCF files to be split.
 
 `"Split mode: CHR"`
 
@@ -290,7 +293,7 @@ After you have made your segmented file structure you can directly move into the
 
 #### FASTA Split
 
-This function allows you to split a single FASTA file containing data on multiple sequences. It is **NOT** a GPU driven function. Therefore does not need an NVIDIA CUDA-capable GPU.
+This function allows you to split a single FASTA file containing data on multiple sequences. It is **NOT** a GPU-driven function. Therefore does not need an NVIDIA CUDA-capable GPU.
 
 
 FASTA Split requires the configuration of the following parameters:
@@ -308,6 +311,23 @@ You can extract a singular sequence by specifying the name of the sequence here.
 This parameter configures the location of the FASTA file to be split. Since this is a singular input it cannot be configured by the `"Input path"` parameter.
 
 Function execution:   
-To execute FASTA split we pass the argument below followed by the location of the parameters.json file.
+To execute FASTA Split we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -sfasta parameters.json` or `./CATE --splitfasta parameters.json`
+
+#### FASTA Merge
+
+This function performs the opposite of the above-mentioned FASTA Split function. It will combine all the FASTA files present in the `"Input path"` folder into a singular FASTA file. Its configurable parameters are as follows:
+
+`"FASTA files folder"`
+
+Specifies the location of the folder containing the FASTA files (FASTA files can have the following extensions: .fasta, .fna, .ffn, .faa, .frn, .fa).
+
+`"Merge FASTA path"`
+
+Name and location of the FASTA file to which all the sequence data will be written.
+
+Function execution:   
+To execute FASTA Merge we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -mfasta parameters.json` or `./CATE --mergefasta parameters.json`
