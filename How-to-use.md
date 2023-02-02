@@ -275,11 +275,11 @@ This value will tell CATE the MAF value with which to filter SNPs. If population
 `"Frequency logic"`
 
 This can be either one of 5 comparison operators. They are as follows:
-* **=** equal to the set MAF.
-* **\>** greater than set MAF.
-* **<** less than set MAF.
-* **\>=** greater than or equal to the set MAF. 
-* **<=** less than or equal to the set MAF.
+* `"="` equal to the set MAF.
+* `"\>"` greater than set MAF.
+* `"<"` less than set MAF.
+* `"\>="` greater than or equal to the set MAF. 
+* `"<="` less than or equal to the set MAF.
 
 Function execution:   
 To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file.
