@@ -161,7 +161,7 @@ This is also a good time to show that all successful program executions are indi
 
 CATE's complimentary tools enable it to become a software suite for genomic data processing. These functions provide the user with some genomic data processing capabilities so that they are able to perform certain tasks without switching software.
 
-Here let us start with the most important of complimentary tools in CATE.
+Let us start with the most important of complimentary tools in CATE.
 
 #### VCF Splitter
 
