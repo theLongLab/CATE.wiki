@@ -285,3 +285,5 @@ Function execution:
 To execute the VCF Splitter we pass the argument followed by the location of the parameters.json file.
 
 `./CATE -svcf parameters.json` or `./CATE --splitvcf parameters.json`
+
+After you have made your segmented file structure you can directly move into the evolutionary analyses. But in this section let's finish looking at the rest of the complimentary tools.
