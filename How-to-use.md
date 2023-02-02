@@ -293,8 +293,7 @@ After you have made your segmented file structure you can directly move into the
 
 #### FASTA Split
 
-This function allows you to split a single FASTA file containing data on multiple sequences. It is **NOT** a GPU-driven function. Therefore does not need an NVIDIA CUDA-capable GPU.
-
+This function allows you to split a single FASTA file containing data on multiple sequences. It is **NOT** a GPU-driven function. Therefore does not need an NVIDIA CUDA-capable GPU or the configuration of the `"CUDA Device ID"` parameter.
 
 FASTA Split requires the configuration of the following parameters:
 
