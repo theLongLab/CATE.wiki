@@ -406,3 +406,22 @@ Function execution:
 To execute Extract haplotypes from VCFs we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -hapext parameters.json` or `./CATE --hapfromvcf parameters.json`
+
+#### Convert MAP File to Gene File
+
+This function will convert a MAP file to [a SNP-based gene file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/single_SNP_gene_list.txt) (The gene file contains coordinates for single SNPs). It will also separate the data by the chromosome the SNPs belong to. Each chromosome's SNPs will be written to a separate gene file. This is typically used by CATE's EHH function. To execute this function requires the configuration of the following parameters:
+
+`"Output path"` 
+
+`"MAP file"`
+
+Points to the location of the MAP file that needs to be split and converted.
+
+`"SNP prefix"`
+
+This is the set of characters or character that will be added in front of each SNP as its Column 1 identifier in the gene file. It will be incremented by the number of the SNP in the gene file.
+
+Function execution:   
+To execute Convert MAP File to Gene File we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -m2g parameters.json` or `./CATE --map2gene parameters.json`
