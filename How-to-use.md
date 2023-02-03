@@ -368,3 +368,36 @@ To execute Convert a GFF to Gene File we pass the argument below followed by the
 
 `./CATE -g2g parameters.json` or `./CATE --gff2gene parameters.json`
 
+#### Extract haplotypes from VCFs
+
+This function is able to identify haplotypes present in a gene region provided the VCF file and the original reference genome the VCF file was created with. The function will output a summary file with a .hsum extension complete with the haplotypes, the places in the sequence where mutations had occurred in relation to the reference genome, and the number of samples with the respective haplotype. It is also capable of reconstructing the FASTA sequences of the haplotypes and when needed, perform a complete population-wide reconstruction of the samples' FASTA sequences.
+
+A [sample](https://github.com/theLongLab/CATE/blob/main/Example_data/Extract%20haplotypes%20from%20VCFs/sample_exhap.hsum) of the output summary file can be found in CATE's Github repo. This is a tab-delimited file. If you look at the sample file you will notice in the "mutated_positions" column that some fields contain the value "NA". This means that these haplotypes contain the original reference genome sequence.
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+Since we have looked at the above parameters before, we won't go through them again. But let us look at the parameters unique to this function.
+
+`"Input path"`
+
+Here, the input path points to CATE's segmented file structure which would have to be created beforehand using CATE's VCF Split funtion.
+
+`"Reference genome hap"`
+
+Tells CATE of the location of the reference genome used to create the original VCF file. It should be in a FASTA format.
+
+`"Population out"`
+
+This parameter can either be `"YES"` or `"NO"`. If it is set to `"YES"` then CATE will reconstruct the entire population's FASTA sequences else it will only create the FASTA sequence of each unique haplotype once. 
+
+The FASTA sequences will be written to the folder named as follows: PopulationID_genefilename.   
+Each FASTA file will be named after the gene name in Column 1 of the gene file. It will contain all the unique haplotypes that were found in that region. If `"Population out"` was set to `"YES"` then an additional FASTA file will be created for each gene with the suffix **_population**.
+
+`"Hap extract gene list"`
+
+Points CATE to the location of the gene list file containing the gene list coordinates, it uses a [standard gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/standard_gene_list.txt). Here you can also set the value to `"universal"`. This will point CATE to the `"Universal gene list"` parameter. This `"Universal gene list"` parameter can be used to point to a gene list file where multiple functions refer to the same gene list.
