@@ -352,3 +352,19 @@ Function execution:
 To execute Extract Genes we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -egenes parameters.json` or `./CATE --extractgenes parameters.json`
+
+#### Convert a GFF to Gene File
+
+Creates CATE's gene list file from a GFF3 file. Note that only regions annotated as genes will be extracted. It requires the configuration of the following parameters:
+
+`"Output path"`  
+
+`"GFF file"`
+
+The location of the GFF3 file that needs to be converted.
+
+Function execution:   
+To execute Convert a GFF to Gene File we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -g2g parameters.json` or `./CATE --gff2gene parameters.json`
+
