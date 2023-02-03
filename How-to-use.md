@@ -401,3 +401,8 @@ Each FASTA file will be named after the gene name in Column 1 of the gene file. 
 `"Hap extract gene list"`
 
 Points CATE to the location of the gene list file containing the gene list coordinates, it uses a [standard gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/standard_gene_list.txt). Here you can also set the value to `"universal"`. This will point CATE to the `"Universal gene list"` parameter. This `"Universal gene list"` parameter can be used to point to a gene list file where multiple functions refer to the same gene list.
+
+Function execution:   
+To execute Extract haplotypes from VCFs we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -hapext parameters.json` or `./CATE --hapfromvcf parameters.json`
