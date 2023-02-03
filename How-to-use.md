@@ -425,3 +425,16 @@ Function execution:
 To execute Convert MAP File to Gene File we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -m2g parameters.json` or `./CATE --map2gene parameters.json`
+
+#### Print default Parameter File
+
+This function will simply print a standard default [parameters.json](https://github.com/theLongLab/CATE/blob/main/parameters.json) file complete with all possible parameters.
+
+It requires no special parameters since if you would be using this function, most probably you do not have a parameter file to configure.
+
+Function execution:   
+To execute Print default Parameter File we pass the argument below followed by the location to which you want your parameters.json file to be created at.
+
+`./CATE -pparam parameters.json` or `./CATE --printparam parameters.json`
+
+***
