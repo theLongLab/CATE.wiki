@@ -330,3 +330,25 @@ Function execution:
 To execute FASTA Merge we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -mfasta parameters.json` or `./CATE --mergefasta parameters.json`
+
+#### Extract Genes
+
+The extract genes function is used to extract FASTA sequences of genes using a reference genome in FASTA format and CATE's gene file coordinates. It requires the configuration of the following parameters:
+
+`"Output path"`   
+`"Intermediate path"`   
+
+Since we know what the above parameters do already let's look at the ones unique to this function.
+
+`"Reference genome ex"`
+
+Specifies the location of the reference genome in FASTA format.
+
+`"Extract gene list"`
+
+Points CATE to the location of the gene list file containing the gene list coordinates, it uses a [standard gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/standard_gene_list.txt). Here you can also set the value to `"universal"`. This will point CATE to the `"Universal gene list"` parameter. This `"Universal gene list"` parameter can be used to point to a gene list file where multiple functions refer to the same gene list. 
+
+Function execution:   
+To execute Extract Genes we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -egenes parameters.json` or `./CATE --extractgenes parameters.json`
