@@ -489,6 +489,6 @@ The step size is also set in bps. If the `"Step size"` is set to the same size a
 
 If the `"Step size"` is set to `0` (zero) this will let CATE know that the user requires a Continuous sliding window calculation. Here the step size will be set to 1 SNP within CATE. Basically, the window size will be calculated for every SNP in the dataset.
 
-1. `"FILE"`
+2. `"FILE"`
 
 In File mode, the user specifies CATE with its gene file. Then CATE uses the coordinates present in the gene file to calculate the test statistics for each region. File mode is activated by setting `"Calculation mode"` as `"File"`.
