@@ -452,6 +452,8 @@ The creation of our framework and the software CATE is centered around these 6 e
 
 There are 7 functions involved in their execution. Running them is simple enough, but they have quite a bit of flexibility when it comes to their parameter configuration.
 
-We will start this section by first focussing on the running of two main analysis modes which involve 5 out of 7 of these functions. Then we will talk about the 4 functions designed around the three neutrality tests of evolution and finish the neutrality tests by discussing the execution of CATE's high-performance mode called Prometheus. Finally, we will finish off the **"How to use"** part of CATE by discussing the execution of the remaining functions.
+We will start this section by first focussing on the running of two main analysis modes which involve 5 out of 7 of these functions. Then we will talk about the 4 functions designed around the three neutrality tests of evolution and finish the neutrality tests by discussing the execution of CATE's high-performance mode called Prometheus. 
+
+Finally, we will finish off the **"How to use"** part of CATE by discussing the execution of the remaining functions.
 
 ***
