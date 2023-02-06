@@ -438,3 +438,20 @@ To execute Print default Parameter File we pass the argument below followed by t
 `./CATE -pparam parameters.json` or `./CATE --printparam parameters.json`
 
 ***
+
+### Evolutionary test functions
+
+The creation of our framework and the software CATE is centered around these 6 evolutionary tests. They are listed below:
+
+1. Tajima's D statistic (1989)
+1. Fu and Li's D, D*, F and F* statistics (1993)
+1. Fay and Wu's normalized H and E statistics (2006)
+1. McDonald–Kreitman Neutrality Index (1991)
+1. Fixation Index (Fst) (1965)
+1. Extended Haplotype Homozygosity (EHH) (2002)
+
+There are 7 functions involved in their execution. Running them is simple enough, but they have quite a bit of flexibility when it comes to their parameter configuration.
+
+We will start this section by first focussing on the running of two main analysis modes which involve 5 out of 7 of these functions. Then we will talk about the 4 functions designed around the three neutrality tests of evolution and finish the neutrality tests by discussing the execution of CATE's high-performance mode called Prometheus. Finally, we will finish off the **"How to use"** part of CATE by discussing the execution of the remaining functions.
+
+***
