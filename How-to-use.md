@@ -491,4 +491,4 @@ If the `"Step size"` is set to `0` (zero) this will let CATE know that the user 
 
 2. `"FILE"`
 
-In File mode, the user specifies CATE with its gene file. Then CATE uses the coordinates present in the gene file to calculate the test statistics for each region. File mode is activated by setting `"Calculation mode"` as `"File"`.
+In File mode, the user specifies CATE with its gene file. Then CATE uses the coordinates present in the gene file to calculate the test statistics for each region. File mode is activated by setting `"Calculation mode"` as `"FILE"`.
