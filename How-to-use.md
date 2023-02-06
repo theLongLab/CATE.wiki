@@ -444,7 +444,7 @@ To execute Print default Parameter File we pass the argument below followed by t
 The creation of our framework and the software CATE is centered around these 6 evolutionary tests. They are listed below:
 
 1. Tajima's D statistic (1989)
-1. Fu and Li's D, D*, F and F* statistics (1993)
+1. Fu and Li's D, D*, F and F* statistics (1993 & 1995)
 1. Fay and Wu's normalized H and E statistics (2006)
 1. McDonald–Kreitman Neutrality Index (1991)
 1. Fixation Index (Fst) (1965)
