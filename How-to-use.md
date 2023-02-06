@@ -477,4 +477,16 @@ Window mode is a calculation type where the bins (calculation ranges) are define
 
 ![windows copy](https://user-images.githubusercontent.com/55466094/216905900-80e304dd-cbf8-433e-80b3-e96d9bdfd09c.png)
 
+These configurations can be accessed using the following two parameters after configuring the `"Calculation mode"` as `"WINDOW"`. These two parameters are as follows:
+
+`"Window size"`
+
+As shown in the diagram window size defines the size of the window to be analyzed in base pairs (bp).
+
+`"Step size"`
+
+The step size is also set in bps. If the `"Step size"` is set to the same size as the `"Window size"` then there will be a nonoverlapping window-wise calculation. If they are different the calculations may or may not overlap.
+
+If the `"Step size"` is set to `0` (zero) this will let CATE know that the user requires a Continuous sliding window calculation. Here the step size will be set to 1 SNP within CATE. Basically, the window size will be calculated for every SNP in the dataset.
+
 1. `"FILE"`
