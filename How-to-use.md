@@ -475,7 +475,7 @@ CATE's `"Calculation mode"` parameter in its parameter file is used to configure
 
 Window mode is a calculation type where the bins (calculation ranges) are defined by a fixed window and step size. There are essentially three configurations that window mode can take as shown below.
 
-![windows copy](https://user-images.githubusercontent.com/55466094/216905900-80e304dd-cbf8-433e-80b3-e96d9bdfd09c.png)
+![windows copy](https://user-images.githubusercontent.com/55466094/216913916-800dc3f9-63bf-4713-811f-7c3fe7742cf0.png)
 
 These configurations can be accessed using the following two parameters after configuring the `"Calculation mode"` as `"WINDOW"`. These two parameters are as follows:
 
