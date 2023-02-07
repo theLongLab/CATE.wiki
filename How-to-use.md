@@ -396,7 +396,7 @@ Tells CATE of the location of the reference genome used to create the original V
 This parameter can either be `"YES"` or `"NO"`. If it is set to `"YES"` then CATE will reconstruct the entire population's FASTA sequences else it will only create the FASTA sequence of each unique haplotype once. 
 
 The FASTA sequences will be written to the folder named as follows: PopulationID_genefilename.   
-Each FASTA file will be named after the gene name in Column 1 of the gene file. It will contain all the unique haplotypes that were found in that region. If `"Population out"` was set to `"YES"` then an additional FASTA file will be created for each gene with the suffix **_population**.
+Each FASTA file will be named after the gene name in Column 1 of the gene file. It will contain all the unique haplotypes that were found in that region. If `"Population out"` was set to `"YES"` then an additional FASTA file will be created for each gene with the suffix **population**.
 
 `"Hap extract gene list"`
 
