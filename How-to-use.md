@@ -505,7 +505,7 @@ For the `"FILE"` mode, each of the seven test functions will have a parameter wh
 
 #### Tajima's D statistic (1989)
 
-The algorithm is designed based on the [original paper](https://doi.org/10.1093/genetics/123.3.585) by Fumio Tajima.
+The algorithm is designed based on the [original paper](https://doi.org/10.1093/genetics/123.3.585) (1989) by Fumio Tajima.
 
 To execute this function requires the configuration of the following parameters:
 
