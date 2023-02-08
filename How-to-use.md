@@ -674,7 +674,7 @@ Will provide the user with confirmation that Prometheus has been activated and t
 Will state the range of query regions being processed.
 
 **REGION 3**   
-Since the GPU is allowed to process all collected SNPs at a time by the `"SNPs per time"` parameter to prevent GPU overloading it will break the SNPs into batches. These batches will be processed by GPU rounds. The round being processed will be stated by CATE on the CLI messages.
+Since the GPU is limited to processing all collected SNPs at a time by the `"SNPs per time"` parameter to prevent GPU overloading CATE will break the SNPs into batches. These batches will be processed by GPU rounds. The round being processed will be stated by CATE on the CLI messages.
 
 Prometheus works on all calculation modes for the four neutrality test functions and the resultant outputs are the same as when Prometheus is not activated. Execution of the neutrality test functions also remains the same.
 
