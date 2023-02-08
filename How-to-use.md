@@ -463,6 +463,8 @@ Finally, we will finish off the **"How to use"** part of CATE by discussing the 
 
 For these functions, the `"Input path"` parameter will refer to the location of CATE's segmented file structure created using its **VCF Splitter** function's **CTSPLIT** mode.
 
+***
+
 #### Calculation mode
 
 CATE's `"Calculation mode"` parameter in its parameter file is used to configure the following five functions:
