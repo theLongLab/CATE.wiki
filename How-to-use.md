@@ -596,8 +596,41 @@ If `"Calculation mode"` is `"WINDOW"`:
 This parameter activates CATE's high-performance mode and it can be either `"YES"` or `"NO"`. The parameters of Prometheus will be discussed in the later sections below.
 
 Function execution:   
-To execute Fu and Li statistics function we pass the argument below followed by the location of the parameters.json file.
+To execute Fay and Wu statistics function we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -w parameters.json` or `./CATE --faywu parameters.json`
 
-Results of Fay and Wu statistics function are written to a tab-delimited [*.fl file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fu%20and%20Li) of this can be found in the CATE's GitHub repository.
+Results of Fay and Wu statistics function are written to a tab-delimited [*.fw file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fay%20and%20Wu) of this can be found in the CATE's GitHub repository.
+
+#### Neutrality test full
+
+Runs all three neutrality tests above in unison.
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"Calculation mode"`
+
+If `"Calculation mode"` is `"FILE"`:
+
+`"Neutrality gene list"`   
+Specifies the location of the gene list file for the calculation of Neutrality tests statistics.
+
+If `"Calculation mode"` is `"WINDOW"`:   
+`Window size`   
+`Step size`
+
+`"Prometheus activate"`   
+This parameter activates CATE's high-performance mode and it can be either `"YES"` or `"NO"`. The parameters of Prometheus will be discussed in the later sections below.
+
+Function execution:   
+To execute the Neutrality tests statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -n parameters.json` or `./CATE --neutrality parameters.json`
+
+Results of the Neutrality tests statistics function are written to a tab-delimited [*.nt file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Neutrality%20full) of this can be found in the CATE's GitHub repository.
