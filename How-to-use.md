@@ -598,6 +598,6 @@ This parameter activates CATE's high-performance mode and it can be either `"YES
 Function execution:   
 To execute Fu and Li statistics function we pass the argument below followed by the location of the parameters.json file.
 
-`./CATE -f parameters.json` or `./CATE --fuli parameters.json`
+`./CATE -w parameters.json` or `./CATE --faywu parameters.json`
 
 Results of Fay and Wu statistics function are written to a tab-delimited [*.fl file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fu%20and%20Li) of this can be found in the CATE's GitHub repository.
