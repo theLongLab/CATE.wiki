@@ -495,4 +495,6 @@ _NOTE: Do not add bp to the end of the_ `"Window size"` _and_ `"Step size"` _par
 
 In File mode, the user specifies CATE with its gene file. Then CATE uses the coordinates present in the gene file to calculate the test statistics for each region. File mode is activated by setting `"Calculation mode"` as `"FILE"`.
 
+For the `"FILE"` mode, each of the seven test functions will have a parameter where you will specify the location of the gene list file. They all have the possibility to be parameterized as `"universal"`. This will then point CATE to the parameter `"Universal gene list"`. This will then point to the location of the gene list file. This enables the possibility to configure all or any combination of the functions to a common gene list file location. 
+
 ***
