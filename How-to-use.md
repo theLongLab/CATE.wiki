@@ -533,3 +533,34 @@ To execute Tajima's D statistic function we pass the argument below followed by 
 `./CATE -t parameters.json` or `./CATE --tajima parameters.json`
 
 Results of Tajima's D statistic function are written to a tab-delimited [*.td file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Tajima's%20D) of this can be found in the CATE's GitHub repository. 
+
+#### Fu and Li's D, D*, F and F* statistics (1993 & 1995)
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"Calculation mode"`
+
+If `"Calculation mode"` is `"FILE"`:
+
+`"Fu and Li gene list"`   
+Specifies the location of the gene list file for the calculation of Fu and Li statistics.
+
+If `"Calculation mode"` is `"WINDOW"`:   
+`Window size`   
+`Step size`
+
+`"Prometheus activate"`   
+This parameter activates CATE's high-performance mode and it can be either `"YES"` or `"NO"`. The parameters of Prometheus will be discussed in the later sections below.
+
+Function execution:   
+To execute Fu and Li statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -f parameters.json` or `./CATE --fuli parameters.json`
+
+Results of Fu and Li statistics function are written to a tab-delimited [*.fl file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fu%20and%20Li) of this can be found in the CATE's GitHub repository. 
