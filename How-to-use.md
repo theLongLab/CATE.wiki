@@ -459,6 +459,10 @@ Finally, we will finish off the **"How to use"** part of CATE by discussing the 
 
 ***
 
+#### Input path parameter
+
+For these functions, the `"Input path"` parameter will refer to the location of CATE's segmented file structure created using its **VCF Splitter** function's **CTSPLIT** mode.
+
 #### Calculation mode
 
 CATE's `"Calculation mode"` parameter in its parameter file is used to configure the following five functions:
@@ -504,6 +508,26 @@ For the `"FILE"` mode, each of the seven test functions will have a parameter wh
 To execute this function requires the configuration of the following parameters:
 
 `"CUDA Device ID"`  
+`"Input path"`   
 `"Intermediate path"`  
 `"Output path"`  
 `"Ploidy"`
+
+`"Calculation mode"`
+
+If `"Calculation mode"` is `"FILE"`:
+
+`"Tajima gene list"`   
+Specifies the location of the gene list file for the calculation of Tajima's D statistic.
+
+If `"Calculation mode"` is `"WINDOW"`:   
+`Window size`   
+`Step size`
+
+`"Prometheus activate"`   
+This parameter activates CATE's high-performance mode and it can be either `"YES"` or `"NO"`. The parameters of Prometheus will be discussed in the later sections below.
+
+Function execution:   
+To execute Tajima's D statistic function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -t parameters.json` or `./CATE --tajima parameters.json`
