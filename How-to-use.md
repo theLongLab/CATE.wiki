@@ -441,7 +441,7 @@ To execute Print default Parameter File we pass the argument below followed by t
 
 ### Evolutionary test functions
 
-The creation of our framework and the software CATE is centered around these 6 evolutionary tests. There are 7 functions involved in their execution.  They are listed below:
+The creation of our framework and the software CATE is centered around these 6 evolutionary tests. There are 7 functions involved in their execution and they are all **CUDA powered** (which means they require a CUDA-enabled NVIDIA GPU).  They are listed below:
 
 1. Tajima's D statistic (1989)
 1. Fu and Li's D, D*, F and F* statistics (1993 & 1995)
@@ -495,6 +495,15 @@ _NOTE: Do not add bp to the end of the_ `"Window size"` _and_ `"Step size"` _par
 
 In File mode, the user specifies CATE with its gene file. Then CATE uses the coordinates present in the gene file to calculate the test statistics for each region. File mode is activated by setting `"Calculation mode"` as `"FILE"`.
 
-For the `"FILE"` mode, each of the seven test functions will have a parameter where you will specify the location of the gene list file. They all have the possibility to be parameterized as `"universal"`. This will then point CATE to the parameter `"Universal gene list"`. This will then point to the location of the gene list file. This enables the possibility to configure all or any combination of the functions to a common gene list file location. 
+For the `"FILE"` mode, each of the seven test functions will have a parameter where you will specify the location of the gene list file. They all have the possibility to be parameterized as `"universal"`. This will point CATE to the parameter `"Universal gene list"`. This will then point to the location of the gene list file. This enables the possibility to configure all or any combination of the functions to a common gene list file location. 
 
 ***
+
+#### Tajima's D statistic (1989)
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
