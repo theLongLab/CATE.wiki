@@ -505,6 +505,8 @@ For the `"FILE"` mode, each of the seven test functions will have a parameter wh
 
 #### Tajima's D statistic (1989)
 
+The algorithm is designed based on the [original paper](https://doi.org/10.1093/genetics/123.3.585) by Fumio Tajima.
+
 To execute this function requires the configuration of the following parameters:
 
 `"CUDA Device ID"`  
@@ -535,6 +537,8 @@ To execute Tajima's D statistic function we pass the argument below followed by 
 Results of Tajima's D statistic function are written to a tab-delimited [*.td file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Tajima's%20D) of this can be found in the CATE's GitHub repository. 
 
 #### Fu and Li's D, D*, F and F* statistics (1993 & 1995)
+
+The D, D* and F statistics are calculated based on the [original paper](https://doi.org/10.1093/genetics/133.3.693) by Fu et al (1993). However due to errors in the equations in the original paper the F* statistic's vf* and uf* are calculated based on the corrected equations in the [paper](https://doi.org/10.1093/genetics/141.1.413) by Simonsen et al (1995).
 
 To execute this function requires the configuration of the following parameters:
 
