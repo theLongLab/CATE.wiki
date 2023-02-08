@@ -636,3 +636,32 @@ To execute the Neutrality tests statistics function we pass the argument below f
 `./CATE -n parameters.json` or `./CATE --neutrality parameters.json`
 
 Results of the Neutrality tests statistics function are written to a tab-delimited [*.nt file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Neutrality%20full) of this can be found in the CATE's GitHub repository.
+
+***
+
+#### Prometheus (High-Performance Mode)
+
+CATE’s high-performance mode is designed to expedite CATE’s GPU-based architecture by processing multiple query regions in unison through CPU multithreading and optionally via SSD-based multi read and write techniques. It has been implemented for the neutrality tests of Tajima’s D, Fu and Li's D, D*, F and F*, Fay and Wu’s H and E as they treat each segregating site independently.
+
+Prometheus is activated by setting the parameter `"Prometheus activate"` as `"YES"`. Afterward, the user must configure the four additional listed below:
+
+`"CPU cores"`
+
+Specifies the maximum number of CPU cores that CATE can access.
+
+`"SNPs per time"`
+
+Specifies the number of SNPs that will be loaded into the GPU at a time.
+
+`"Number of genes"`
+
+Specifies the number of query regions CATE will process at a time.
+
+`"Multi read"`
+
+Can be either `"YES"` or `"NO"`. Should be used if the system is equipped with an SSD drive. Allows CATE to read multiple files at once.
+
+Prometheus terminal outputs are slightly different from that of a normal run. A normal run will provide the user with a real-time output of the results but since Prometheus on CATE conducts batch processing it will not do this and only provide the status of the batch of query regions being processed. A capture of CATE's Prometheus mode is shown below.
+
+![prometheus copy](https://user-images.githubusercontent.com/55466094/217492909-a11d239f-196f-4a64-98d3-7dae91ac75cf.jpg)
+
