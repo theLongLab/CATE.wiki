@@ -568,3 +568,36 @@ To execute Fu and Li statistics function we pass the argument below followed by 
 `./CATE -f parameters.json` or `./CATE --fuli parameters.json`
 
 Results of Fu and Li statistics function are written to a tab-delimited [*.fl file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fu%20and%20Li) of this can be found in the CATE's GitHub repository. 
+
+#### Fay and Wu's normalized H and E statistics (2006)
+
+The algorithm is designed based on the [original paper](https://doi.org/10.1534/genetics.106.061432) of Fay and Wu's normalized H and E statistics (2006).
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"Calculation mode"`
+
+If `"Calculation mode"` is `"FILE"`:
+
+`"Fay and Wu gene list"`   
+Specifies the location of the gene list file for the calculation of Fay and Wu statistics.
+
+If `"Calculation mode"` is `"WINDOW"`:   
+`Window size`   
+`Step size`
+
+`"Prometheus activate"`   
+This parameter activates CATE's high-performance mode and it can be either `"YES"` or `"NO"`. The parameters of Prometheus will be discussed in the later sections below.
+
+Function execution:   
+To execute Fu and Li statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -f parameters.json` or `./CATE --fuli parameters.json`
+
+Results of Fay and Wu statistics function are written to a tab-delimited [*.fl file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fu%20and%20Li) of this can be found in the CATE's GitHub repository.
