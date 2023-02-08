@@ -643,7 +643,7 @@ Results of the Neutrality tests statistics function are written to a tab-delimit
 
 CATE’s high-performance mode is designed to expedite CATE’s GPU-based architecture by processing multiple query regions in unison through CPU multithreading and optionally via SSD-based multi read and write techniques. It has been implemented for the neutrality tests of Tajima’s D, Fu and Li's D, D*, F and F*, Fay and Wu’s H and E as they treat each segregating site independently.
 
-Prometheus is activated by setting the parameter `"Prometheus activate"` as `"YES"`. Afterward, the user must configure the four additional listed below:
+Prometheus is activated by setting the parameter `"Prometheus activate"` as `"YES"`. Afterward, the user must configure the four additional parameters listed below:
 
 `"CPU cores"`
 
@@ -665,3 +665,18 @@ Prometheus terminal outputs are slightly different from that of a normal run. A 
 
 ![prometheus copy](https://user-images.githubusercontent.com/55466094/217492909-a11d239f-196f-4a64-98d3-7dae91ac75cf.jpg)
 
+Let us take a quick look at the regions in the figure above to get an understanding of the CLI output.
+
+**REGION 1**
+
+Will provide the user with confirmation that Prometheus has been activated and that the entered parameters have been successfully received by CATE.
+
+**REGION 2**
+
+Will state the range of query regions being processed.
+
+**REGION 3**
+
+Since the GPU is allowed to process all collected SNPs at a time by the `"SNPs per time"` parameter to prevent GPU overloading it will break the SNPs into batches. These batches will be processed by GPU rounds. The round being processed will be stated by CATE on the CLI messages.
+
+*** 
