@@ -531,3 +531,5 @@ Function execution:
 To execute Tajima's D statistic function we pass the argument below followed by the location of the parameters.json file.
 
 `./CATE -t parameters.json` or `./CATE --tajima parameters.json`
+
+Results of Tajima's D statistic function are written to a tab-delimited [*.td file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Tajima's%20D) of this can be found in the CATE's GitHub repository. 
