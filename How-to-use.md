@@ -678,4 +678,58 @@ Since the GPU is limited to processing all collected SNPs at a time by the `"SNP
 
 Prometheus works on all calculation modes for the four neutrality test functions and the resultant outputs are the same as when Prometheus is not activated. Execution of the neutrality test functions also remains the same.
 
-*** 
+***
+
+#### Fixation Index (Fst) (1965)
+
+Is able to calculate the Fixation Index between multiple populations. CATE's version of the Fst does not have a limitation on the number of populations that can be defined. 
+
+To execute this function requires the configuration of the following parameters:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"Population index file path"`
+
+The populations that each sample belongs to must be defined by this [three-column tab-delimited file](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fixation%20Index/Population_files). CATE assumes that the columns have titles, therefore column headers must always be present. They are as follows:
+
+1. Sample_name
+
+These are the IDs of the samples in the VCF files.
+
+2. population_ID
+
+This is the custom populations or sub-populations the samples belong to.
+
+3. Super_population
+
+This is the name of the main populations the samples belong to, which was used to define the populations during the VCF Splitter's CTSPLIT execution. These are the populations under which CATE has created the segmented file hierarchy.
+
+A few [examples of these files](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fixation%20Index/Population_files) are present in CATE's GitHub repository.
+
+`"Population ID"`
+
+Provide the combination of populations whose Fixation Index needs to be calculated. Any combination of two or more populations can be configured using the population IDs defined in the file in the `"Population index file path"`'s second column. 
+
+They have to be separated by a "," (comma): `"AFR,XKY,ZXY"`   
+
+`"Calculation mode"`
+
+If `"Calculation mode"` is `"FILE"`:
+
+`"Fst gene list"`     
+Specifies the location of the gene list file for the calculation of Fixation Index statistics.
+
+If `"Calculation mode"` is `"WINDOW"`:   
+`Window size`   
+`Step size`
+
+Function execution:   
+To execute the Fixation Index statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -x parameters.json` or `./CATE --fst parameters.json`
+
+Results of the Fixation Index statistics function are written to a tab-delimited [*.fst file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fixation%20Index) of this can be found in the CATE's GitHub repository.
