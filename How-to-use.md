@@ -447,8 +447,8 @@ The creation of our framework and the software CATE is centered around these 6 e
 1. Fu and Li's D, D*, F and F* statistics (1993 & 1995)
 1. Fay and Wu's normalized H and E statistics (2006)
 1. Neutrality test full (Runs all three neutrality tests above in unison)
-1. McDonald–Kreitman Neutrality Index (1991)
 1. Fixation Index (Fst) (1965)
+1. McDonald–Kreitman Neutrality Index (1991)
 1. Extended Haplotype Homozygosity (EHH) (2002)
 
 Running these functions is simple enough, but they have quite a bit of flexibility when it comes to their parameter configuration.
