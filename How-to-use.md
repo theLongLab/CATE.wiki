@@ -682,7 +682,7 @@ Prometheus works on all calculation modes for the four neutrality test functions
 
 #### Fixation Index (Fst) (1965)
 
-Is able to calculate the Fixation Index between multiple populations. CATE's version of the Fst does not have a limitation on the number of populations that can be defined. 
+This function is able to calculate the Fixation Index between multiple populations. CATE's version of the Fst does not have a limitation on the number of populations that can be defined. 
 
 To execute this function requires the configuration of the following parameters:
 
