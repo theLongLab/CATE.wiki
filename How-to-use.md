@@ -876,4 +876,4 @@ Results of the Extended Haplotype Homozygosity statistics function are written t
 ***
 
 With that, we conclude CATE's **How to use**. We hope this has provided you with the required preliminary understanding of the functions.   
-Good luck with your speedy calculations.
+We wish you the best of luck with your speedy calculations:fire:.
