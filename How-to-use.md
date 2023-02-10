@@ -769,6 +769,50 @@ Now let's take a look at the common parameters:
 `"Output path"`  
 `"Ploidy"`
 
+**Protein coding parameters**
+
+Since McDonald–Kreitman test involves detecting synonymous to non synonymous mutations we have allowed the user to define the codon information using the following three parameters. We have provided some standard examples for each.
+
+`"Start codon(s)"`
+
+Defines the codons that indicate the start of a coding region.   
+Example: `"ATG"`
+
+`"Stop codon(s)"` 
+
+Defines codons that indicate the stop of a coding region.   
+Example: `"TAA,TAG,TGA"`  
+
+`"Genetic code"`
+
+Defines the amino acids and the codons they are being coded by. It follows the following format:   
+**AMINO_ACID|CODONS_SEPERATED_BY_COMMAS;**   
+The vertical line (|) signifies the following of the codon information for the amino acid.   
+The semi-colon (;) signifies the end of that particular amino acid's coding information. 
+
+Example: 
+`"A|GCT,GCC,GCA,GCG;R|CGT,CGC,CGA,CGG,AGA,AGG;N|AAT,AAC;D|GAT,GAC;B|AAT,AAC,GAC;C|TGT,TGC;Q|CAA,CAG;E|GAA,GAG;Z|CAA,CAG,GAA;G|GGT,GGC,GGA,GGG;H|CAT,CAC;M|ATG;I|ATT,ATC,ATA;L|CTT,CTC,CTA,CTG,TTA,TTG;K|AAA,AAG;F|TTT,TTC;P|CCT,CCC,CCA,CCG;S|TCT,TCC,TCA,TCG,AGT,AGC;T|ACT,ACC,ACA,ACG;W|TGG;Y|TAT,TAC;V|GTT,GTC,GTA,GTG;X|TAA,TGA,TAG"`
+
 `"ORF known"`
+
+ORF stands for Open Reading Frame and this parameter can be either `"YES"` or `"NO"`.
+
+If `"YES"` it would state that the coordinates of the query region stated in the gene file are the coordinates for the target ORF/ coding region and CATE does not need to find the ORF within the query region.
+
+If `"NO"` CATE will begin to look for the ORF within the query region. It will look at individual frames within the query region to find the most viable ORF. The longest coding sequence will be considered the most significant with the highest likelihood that the sequence corresponds to the Open Reading Frame.
+
 `"Reference genome mk"`
-`""McDonald–Kreitman gene list"`
+
+The location of the FASTA sequence that was used for the creation of the VCF files.
+
+`"McDonald–Kreitman gene list"`
+
+Specifies the location of the gene list file for the calculation of McDonald–Kreitman statistics.
+
+Function execution:   
+To execute McDonald–Kreitman statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -m parameters.json` or `./CATE --mk parameters.json`
+
+Results of McDonald–Kreitman statistics function are written to a tab-delimited [*.mc file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/McDonald%E2%80%93Kreitman%20Neutrality%20Index) of this can be found in the CATE's GitHub repository.
+
