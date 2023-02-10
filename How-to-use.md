@@ -773,17 +773,17 @@ Now let's take a look at the common parameters:
 
 Since McDonald–Kreitman test involves detecting synonymous to non synonymous mutations we have allowed the user to define the codon information using the following three parameters. We have provided some standard examples for each.
 
-`"Start codon(s)"`
+1. `"Start codon(s)"`
 
 Defines the codons that indicate the start of a coding region.   
 Example: `"ATG"`
 
-`"Stop codon(s)"` 
+2. `"Stop codon(s)"` 
 
 Defines codons that indicate the stop of a coding region.   
 Example: `"TAA,TAG,TGA"`  
 
-`"Genetic code"`
+3. `"Genetic code"`
 
 Defines the amino acids and the codons they are being coded by. It follows the following format:   
 **AMINO_ACID|CODONS_SEPERATED_BY_COMMAS;**   
