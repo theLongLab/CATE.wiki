@@ -872,3 +872,8 @@ To execute the Extended Haplotype Homozygosity statistics function we pass the a
 `./CATE -e parameters.json` or `./CATE --ehh parameters.json`
 
 Results of the Extended Haplotype Homozygosity statistics function are written to a tab-delimited [*.ehh file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/EHH) of this can be found in the CATE's GitHub repository.
+
+***
+
+With that, we conclude CATE's **How to use**. We hope this has provided you with the required preliminary understanding of the functions.
+Good luck with your speedy calculations.
