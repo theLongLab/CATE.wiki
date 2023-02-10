@@ -830,13 +830,13 @@ In these modes, the query region defined is the core haplotype region. The exten
 
 1. FIXED mode
 
-In **FIXED** methods it can either be a positive (+) value or a negative (-) value. The core haplotype's start position will be augmented by the user-specified value and this will be extended region to be analyzed.
+In FIXED methods it can either be a positive (+) value or a negative (-) value. The core haplotype's start position will be augmented by the user-specified value and this will be extended region to be analyzed.
 
 For this mode the `"Range mode"` parameter should be set as `"FIXED"` and the `"FIXED mode"` parameter must have the augmentation value (Example: "+10000").
 
 2. FILE mode
 
-This mode will use a specialized gene file with three columns. An [example of such a gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/FILE_EHH_gene_list.txt) is provided in CATE's GitHub repository. For this mode the `"Range mode"` parameter should be set as `"FILE".
+This mode will use a specialized gene file with three columns. An [example of such a gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/FILE_EHH_gene_list.txt) is provided in CATE's GitHub repository. For this mode, the `"Range mode"` parameter should be set as `"FILE"`. The coordinates of the extended region can be provided as a range, or even as positive (+) value or a negative (-) values similar to the FIXED mode.
 
 Now let's move on to the SNP and BP modes:
 
@@ -848,11 +848,11 @@ The outputs will be produced to a folder in the `"Output path"` with the name of
 
 1. SNP mode
 
-For this mode, the `"Range mode"` parameter should be set as `"SNP" and the `"SNP default count"` parameter should have the number of SNPs by which CATE will displace on either side of the SNP.
+For this mode, the `"Range mode"` parameter should be set as `"SNP"` and the `"SNP default count"` parameter should have the number of SNPs by which CATE will displace on either side of the SNP.
 
 2. BP mode 
 
-For this mode, the `"Range mode"` parameter should be set as `"BP" and the `"SNP BP displacement"` parameter should have the number of Base Pairs by which CATE will displace on either side of the SNP.
+For this mode, the `"Range mode"` parameter should be set as `"BP"` and the `"SNP BP displacement"` parameter should have the number of Base Pairs by which CATE will displace on either side of the SNP.
 
 The common parameters are as follows:
 
