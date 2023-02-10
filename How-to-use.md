@@ -540,7 +540,7 @@ Results of Tajima's D statistic function are written to a tab-delimited [*.td fi
 
 #### Fu and Li's D, D*, F and F* statistics (1993 & 1995)
 
-The D, D* and F statistics are calculated based on the [original paper](https://doi.org/10.1093/genetics/133.3.693) by Fu et al (1993). However due to errors in the equations in the original paper the F* statistic's vf* and uf* are calculated based on the corrected equations in the [paper](https://doi.org/10.1093/genetics/141.1.413) by Simonsen et al (1995).
+The D, D* and F statistics are calculated based on the [original paper](https://doi.org/10.1093/genetics/133.3.693) by Fu et al (1993). However, due to errors in the equations in the original paper the F* statistic's vf* and uf* are calculated based on the corrected equations in the [paper](https://doi.org/10.1093/genetics/141.1.413) by Simonsen et al (1995).
 
 To execute this function requires the configuration of the following parameters:
 
@@ -733,3 +733,42 @@ To execute the Fixation Index statistics function we pass the argument below fol
 `./CATE -x parameters.json` or `./CATE --fst parameters.json`
 
 Results of the Fixation Index statistics function are written to a tab-delimited [*.fst file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/Fixation%20Index) of this can be found in the CATE's GitHub repository.
+
+#### McDonald–Kreitman Neutrality Index (1991)
+
+There are two main methods of McDonald–Kreitman Neutrality Index calculation in CATE. We will first look at the parameters that are unique to each one and then follow through with the common parameters.
+
+The modes are specified using the `"Alignment mode"` parameter.
+
+They are as follows:
+
+1. `"CHROM"` mode
+
+Takes the input of an alignment for the entire chromosome with the entire chromosome or gene region of the outgroup sequence.   
+The preferred software with which chromosome-wide whole genome alignment should be performed is: [GSAlign]( https://github.com/hsinnan75/GSAlign)   
+PLEASE ensure that the **REFERENCE sequence is first** and the **OUTGROUP sequence is second**.   
+Alignment file of the reference genome to the outgroup genome must also be provided in a *.maf format file.
+
+This mode will take in only a single alignment file and its location must be specified using the `"Alignment file"` parameter.
+
+2. `"GENE"` mode
+
+This is the per-gene alignment method. Here we take the query region and align it to the respective sequence of the outgroup.   
+Alignments should be performed using NCBI's BLASTN tool. This is available either [online](https://blast.ncbi.nlm.nih.gov/Blast.cgi) or for [download via BLAST+](https://anaconda.org/bioconda/blast).   
+PLEASE ensure that the **REFERENCE** gene sequence is the **QUERY** and **OUTGROUP** gene sequence is the **SUBJECT**.   
+You can use CATE's [Extract Genes function](https://github.com/theLongLab/CATE/wiki/How-to-use#extract-genes), to get the REFERENCE gene sequences.   
+Alignments must be provided in the blastn *.txt format.
+
+This mode uses a special format of CATE's gene file with a third column. The third column will contain the location of the alignment file for each query region. A sample of such a [gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/MK_test_gene_list.txt) is available in CATE's GitHub repository.
+
+Now let's take a look at the common parameters:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"ORF known"`
+`"Reference genome mk"`
+`""McDonald–Kreitman gene list"`
