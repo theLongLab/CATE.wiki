@@ -814,5 +814,61 @@ To execute McDonald–Kreitman statistics function we pass the argument below fo
 
 `./CATE -m parameters.json` or `./CATE --mk parameters.json`
 
-Results of McDonald–Kreitman statistics function are written to a tab-delimited [*.mc file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/McDonald%E2%80%93Kreitman%20Neutrality%20Index) of this can be found in the CATE's GitHub repository.
+Results of the McDonald–Kreitman statistics function are written to a tab-delimited [*.mc file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/McDonald%E2%80%93Kreitman%20Neutrality%20Index) of this can be found in the CATE's GitHub repository.
 
+#### Extended Haplotype Homozygosity (EHH) (2002)
+
+As shown below CATE's EHH has four modes divided into two main methods.
+
+![ehh](https://user-images.githubusercontent.com/55466094/218139703-cad6d529-360f-470c-8cf7-5c3f7353d3b4.png)
+
+The mode can be specified by the parameter: `"Range mode"`
+
+We will first look at FIXED and FILE modes:
+
+In these modes, the query region defined is the core haplotype region. The extended haplotypes for these modes can be defined in two ways.
+
+1. FIXED mode
+
+In **FIXED** methods it can either be a positive (+) value or a negative (-) value. The core haplotype's start position will be augmented by the user-specified value and this will be extended region to be analyzed.
+
+For this mode the `"Range mode"` parameter should be set as `"FIXED"` and the `"FIXED mode"` parameter must have the augmentation value (Example: "+10000").
+
+2. FILE mode
+
+This mode will use a specialized gene file with three columns. An [example of such a gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/FILE_EHH_gene_list.txt) is provided in CATE's GitHub repository. For this mode the `"Range mode"` parameter should be set as `"FILE".
+
+Now let's move on to the SNP and BP modes:
+
+Most EHH software uses this method for EHH calculations. Here the core haplotypes will always be 0 (Reference allele) and 1 (Alternate allele). Therefore, the query regions consist of a single SNP. An [example of the gene list file](https://github.com/theLongLab/CATE/blob/main/Example_data/Gene%20List%20files/single_SNP_gene_list.txt) used by CATE in this instance is also provided in CATE's GitHub repository.
+
+Both modes require CPU-level multi-threading and therefore require the `"EHH CPU cores"` parameter to define the number of CPU cores CATE can use.
+
+The outputs will be produced to a folder in the `"Output path"` with the name of the gene list file. Each query SNP will have a separate output file created.
+
+1. SNP mode
+
+For this mode, the `"Range mode"` parameter should be set as `"SNP" and the `"SNP default count"` parameter should have the number of SNPs by which CATE will displace on either side of the SNP.
+
+2. BP mode 
+
+For this mode, the `"Range mode"` parameter should be set as `"BP" and the `"SNP BP displacement"` parameter should have the number of Base Pairs by which CATE will displace on either side of the SNP.
+
+The common parameters are as follows:
+
+`"CUDA Device ID"`  
+`"Input path"`   
+`"Intermediate path"`  
+`"Output path"`  
+`"Ploidy"`
+
+`"EHH FILE path"`
+
+Specifies the location of the gene list file for the calculation of Extended Haplotype Homozygosity statistics.
+
+Function execution:   
+To execute the Extended Haplotype Homozygosity statistics function we pass the argument below followed by the location of the parameters.json file.
+
+`./CATE -e parameters.json` or `./CATE --ehh parameters.json`
+
+Results of the Extended Haplotype Homozygosity statistics function are written to a tab-delimited [*.ehh file. Example results](https://github.com/theLongLab/CATE/tree/main/Example_data/Evolutionary%20tests/EHH) of this can be found in the CATE's GitHub repository.
