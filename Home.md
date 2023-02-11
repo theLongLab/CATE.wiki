@@ -23,7 +23,7 @@ To learn more about how you can use CATE in your workflow please read through ou
 
 ***
 
-We hope that CATE helps you in your genomic data analysis and solves the age-old problem of larger-scale data processing being limited by time and resource availability. 
+We hope that CATE helps you in your genomic data analysis and solves the age-old problem of large-scale data processing being limited by time and resource availability. 
 
 CATE's [GitHub repository](https://github.com/theLongLab/CATE) has its complete documented source code.   
 
