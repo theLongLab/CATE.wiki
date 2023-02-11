@@ -1,5 +1,27 @@
-![logo](https://user-images.githubusercontent.com/55466094/205796730-46a3fa38-f6a6-4f30-b8db-1109f062888e.png)
 
-Welcome to the CATE wiki!
+![wiki hello](https://user-images.githubusercontent.com/55466094/218250374-b8076078-bd68-40ff-a380-30bb5503517f.png)
 
-_Wiki is currently being written..._
+# Welcome to the CATE
+
+CATE or CUDA Accelerated Testing of Evolution is a GPU-powered, large-scale parallelization software solution to variant call genomic data (VCFs) processing. CATE can conduct evolutionary tests on expansive data sets in mere minutes whereas counterpart software takes days using a fraction of the computational resources.
+
+CATE boldly claims this guarantee of speed and resource efficiency through its unique segmented file structure and its scalable algorithmic implementations that are designed to be optimized for GPU-level parallelization with adaptability for CPU and SSD technologies.
+
+To learn more about how you can use CATE in your workflow please read through our Wiki and if you want to know about the framework that CATE implements please read our [preprint](https://doi.org/10.1101/2023.01.31.526501).
+
+***
+
+###  Wiki contents
+
+1. [Home](https://github.com/theLongLab/CATE/wiki)
+1. [About](https://github.com/theLongLab/CATE/wiki/About)
+1. [Software Overview](https://github.com/theLongLab/CATE/wiki/Software-Overview)
+1. [Requirements](https://github.com/theLongLab/CATE/wiki/Requirements)
+1. [Installation](https://github.com/theLongLab/CATE/wiki/Installation)
+1. [How to use](https://github.com/theLongLab/CATE/wiki/How-to-use)
+1. [Citation](https://github.com/theLongLab/CATE/wiki/Citation)
+
+***
+
+CATE's [GitHub repository](https://github.com/theLongLab/CATE) has its complete documented source code.   
+Good luck and enjoy using CATE.
