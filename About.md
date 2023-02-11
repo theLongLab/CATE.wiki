@@ -1,6 +1,8 @@
-# CATE
+CATE stands for **C**UDA **A**ccelerated **T**esting of **E**volution.   
 
-CATE abbreviated from CUDA Accelerated Testing of Evolution is a fast and scalable CUDA implementation to conduct highly parallelized evolutionary tests on large-scale genomic data.
+It is a fast and scalable CUDA implementation to conduct highly parallelized evolutionary tests on large-scale genomic data.   
+CATE is written in the programming languages of C, C++, and NVIDIA's CUDA.
 
-Through this wiki we hope to provide the user with a guide on how to use the program and explain its functionalities and capabilities as well as its limitations.
+***
 
+CATE has been developed at [Long Lab](https://github.com/theLongLab) at the University of Calgary.
