@@ -1,7 +1,7 @@
 
 ![wiki hello](https://user-images.githubusercontent.com/55466094/218250374-b8076078-bd68-40ff-a380-30bb5503517f.png)
 
-# Welcome to the CATE
+# Welcome to CATE
 
 CATE or CUDA Accelerated Testing of Evolution is a GPU-powered, large-scale parallelization software solution to variant call genomic data (VCFs) processing. CATE can conduct evolutionary tests on expansive data sets in mere minutes whereas counterpart software takes days using a fraction of the computational resources.
 
