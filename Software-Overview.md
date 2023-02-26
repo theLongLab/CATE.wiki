@@ -38,7 +38,7 @@ CATE has a total of 17 functions. Eight complimentary tools were designed for ge
 6. Haplotype extractor
    -  Identifies unique haplotypes for different regions and reconstructs the FASTA sequences for each haplotype. Can be used to reconstruct the entire sequence population as well.
 7.  MAP File to Gene File converter
-    - Used to extract the SNPs from a MAP file. It organizes them into CATE’s gene file format for EHH SNP mode.
+    - Used to extract the SNPs from a MAP file. It organizes them into CATE’s gene file format for EHH SNP/ BP mode.
 8. Print sample parameter file
    -  Automatically generates a sample parameter file for the user.
 
