@@ -786,7 +786,9 @@ Example: `"TAA,TAG,TGA"`
 3. `"Genetic code"`
 
 Defines the amino acids and the codons they are being coded by. It follows the following format:   
-**AMINO_ACID|CODONS_SEPERATED_BY_COMMAS;**   
+
+**AMINO_ACID|CODONS_SEPERATED_BY_COMMAS;**  
+ 
 The vertical line (|) signifies the following of the codon information for the amino acid.   
 The semi-colon (;) signifies the end of that particular amino acid's coding information. 
 
