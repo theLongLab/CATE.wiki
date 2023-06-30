@@ -7,7 +7,7 @@ CATE or CUDA Accelerated Testing of Evolution is a GPU-powered, large-scale para
 
 CATE boldly claims this guarantee of speed and resource efficiency through its unique segmented file structure and its scalable algorithmic implementations that are designed to be optimized for GPU-level parallelization with adaptability for CPU and SSD technologies.
 
-To learn more about how you can use CATE in your workflow please read through our Wiki and if you want to know about the framework that CATE implements please read our [preprint](https://doi.org/10.1101/2023.01.31.526501).
+To learn more about how you can use CATE in your workflow please read through our Wiki and if you want to know about the framework that CATE implements please read our [published journal article](https://doi.org/10.1111/2041-210X.14168).
 
 ***
 
