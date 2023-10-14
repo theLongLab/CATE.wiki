@@ -9,4 +9,4 @@ Methods in Ecology and Evolution, 00, 1–15.
 
 Citation of the code can be done via the Zenodo link below:
 
-[![DOI](https://zenodo.org/badge/487117368.svg)](https://zenodo.org/badge/latestdoi/487117368)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7987769.svg)](https://doi.org/10.5281/zenodo.7987769)
