@@ -1,6 +1,6 @@
 **In this section we will look at how to install CATE**
 
-CATE can be used on device or using Google Colab.
+CATE can be used on device or online using Google Colab.
 
 ### CATE on Google Colab
 
