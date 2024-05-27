@@ -6,7 +6,7 @@ CATE can be used on device or online using Google Colab.
 
 To use CATE online via Google Colab please use the link: [CATE on Colab](https://colab.research.google.com/drive/1p8I2umE1U2gEB95eKwg0-fdtOLbgR13-?usp=sharing).
 
-__Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU)__
+__Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
 
 ### On device installation
 
