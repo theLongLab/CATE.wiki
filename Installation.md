@@ -1,5 +1,15 @@
 **In this section we will look at how to install CATE**
 
+CATE can be used on device or using Google Colab.
+
+### CATE on Google Colab
+
+To use CATE online via Google Colab please use the link: [CATE on Colab](https://colab.research.google.com/drive/1p8I2umE1U2gEB95eKwg0-fdtOLbgR13-?usp=sharing).
+
+__Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU)__
+
+### On device installation
+
 To install CATE as is you will have to download the code from our [GitHub repository](https://github.com/theLongLab/CATE) and compile it on-site.
 
 The recommended command line prompts are provided below.
