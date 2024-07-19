@@ -5,6 +5,14 @@ Apollo is a comprehensive simulation software for epidemics in a population comp
 
 Apollo is a stochastic evolutionary simulator for haploid viruses, designed to study the progression of a disease across a population. Apollo’s simulations move forward in time and aim to facilitate the design of highly dynamic and robust simulation models for studying within-host viral evolution and disease spread.
 
-As shown in the figure below to achieve this level of granularity in epidemic capture Apollo is based on five main hierarchies of simulation. It begins at the population level with the generation of contact networks that govern the transmission of the disease across the population. Next, it factors the host model, with the flexibility to implement heterogeneity in host types, accounting from tissue to cellular level dynamics with features to implement host behavioral patterns. Finally, Apollo accounts for evolutionary mechanics ranging from mutations, proofreading, recombination, and the subsequent phenotypic expressions that result in selection pressures.
+As shown below to achieve this level of granularity in epidemic capture Apollo is based on five main hierarchies of simulation.
+
+1. Network/ Population 
+1. Host 
+1. Within-host Tissue 
+1. Within-host Genome 
+1. Viral genome 
+
+It begins at the population level with the generation of contact networks that govern the transmission of the disease across the population. Next, it factors the host model, with the flexibility to implement heterogeneity in host types, accounting from tissue to cellular level dynamics with features to implement host behavioral patterns. Finally, Apollo accounts for evolutionary mechanics ranging from mutations, proofreading, recombination, and the subsequent phenotypic expressions that result in selection pressures.
 
 ![Figure_1_ver_2](https://github.com/user-attachments/assets/58906740-b71b-45a4-b2a3-8fd22d8b7330)
