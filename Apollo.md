@@ -3,9 +3,9 @@
 
 Apollo is a comprehensive simulation software for epidemics in a population complete with within-host dynamics. It is powered by CATE, our large-scale parallel processing architecture.
 
-Apollo is a stochastic evolutionary simulator for haploid viruses, designed to study the progression of a disease across a population. Apollo’s simulations move forward in time and aim to facilitate the design of highly dynamic and robust simulation models for studying within-host viral evolution and disease spread.
+Apollo is a stochastic evolutionary simulator for _haploid_ viruses, designed to study the progression of a disease across a population. Apollo’s simulations move _forward in time_ and aim to facilitate the design of highly dynamic and robust simulation models for studying within-host viral evolution and disease spread.
 
-As shown below to achieve this level of granularity in epidemic capture Apollo is based on five main hierarchies of simulation.
+As shown below to achieve this level of granularity in epidemic capture Apollo is based on **five main hierarchies** of simulation.
 
 1. Network/ Population 
 1. Host 
