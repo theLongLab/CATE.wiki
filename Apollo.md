@@ -1,6 +1,5 @@
-## Introduction
-
 ![apollo](https://github.com/user-attachments/assets/6171f586-fd29-48e0-9d88-12b07af46b70)
+## Introduction
 
 Apollo is a comprehensive simulation software for epidemics in a population complete with within-host dynamics. It is powered by CATE, our large-scale parallel processing architecture.
 
