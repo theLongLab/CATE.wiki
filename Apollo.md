@@ -29,9 +29,7 @@ _Now, when you install CATE, you get Apollo along with it._
 
 A key **improvement** of Apollo over CATE is that it can use multiple NVIDIA CUDA GPUs.
 
-***
-
-## Parameter files
+### Parameter files
 
 Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. They are as follows:
 
