@@ -38,4 +38,8 @@ Apollo requires four different types of parameter files to function, allowing th
 3. Host parameter file
 4. Sequence parameter file
 
-Setup and configuration of the Parameter files are available in Apollo's user manual.
+A detailed description of the setup and configuration of the Parameter files is available in Apollo's user manual.
+
+### Execution of functions
+
+Apollo in CATE comes equipped with the main simulator tool and five utility tools.
