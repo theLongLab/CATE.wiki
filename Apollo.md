@@ -19,6 +19,8 @@ To achieve this level of granularity in epidemic capture Apollo is based on **fi
 
 As shown above, Apollo begins at the population level with the generation of contact networks that govern the transmission of the disease across the population. Next, it factors the host model, with the flexibility to implement heterogeneity in host types, accounting from tissue to cellular level dynamics with features to implement host behavioral patterns. Finally, Apollo accounts for evolutionary mechanics ranging from mutations, proofreading, recombination, and the subsequent phenotypic expressions that result in selection pressures.
 
+***
+
 ## Overview
 
 Apollo is provided as part of the CATE software framework. In addition to the main simulator function, it comes equipped with its own five utility tools intended to assist with the downstream analysis of the resultant simulations.
@@ -27,11 +29,15 @@ _Now, when you install CATE, you get Apollo along with it._
 
 A key **improvement** of Apollo over CATE is that it can use multiple NVIDIA CUDA GPUs.
 
+***
+
 ### Parameter files
 
-Apollo requires four different types of parameter files to function, allowing the ser to configure the simulation across the five different hierarchies. They are as follows:
+Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. They are as follows:
 
 1. Master parameter file
 2. Network parameter file
-2. Host parameter file
-3. Sequence parameter file
+3. Host parameter file
+4. Sequence parameter file
+
+Setup and configuration of the Parameter files are available in Apollo's user manual.
