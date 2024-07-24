@@ -53,6 +53,6 @@ To execute the Apollo simulator function we pass the argument below followed by 
 
 `./CATE -sim parameters.json` or `./CATE --simulator master_parameters.json`
 
-#### Utility function
+#### Utility functions
 
 As stated Apollo comes equipped with five utility functions. Let's look at what they are and how they can be executed.
