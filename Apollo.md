@@ -42,7 +42,7 @@ A detailed description of the setup and configuration of the Parameter files is 
 
 ### Execution of functions
 
-Apollo in CATE has the main simulator tool and five utility tools.
+Apollo in CATE has the main simulator tool and five utility tools. The following text provides only an overview of function execution. Please read the user manual for a detailed understanding of function execution.
 
 #### Apollo simulator
 
@@ -51,7 +51,7 @@ This is the main simulator tool named Apollo now fully integrated into CATE. Use
 Function execution:
 To execute the Apollo simulator function we pass the argument below followed by the location of the master_parameters.json file.
 
-`./CATE -sim parameters.json` or `./CATE --simulator master_parameters.json`
+`./CATE -sim master_parameters.json` or `./CATE --simulator master_parameters.json`
 
 #### Utility functions
 
