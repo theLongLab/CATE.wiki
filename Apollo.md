@@ -31,7 +31,7 @@ A key **improvement** of Apollo over CATE is that it can use multiple NVIDIA CUD
 
 ### Parameter files
 
-Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. They are as follows:
+Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. Consistent with CATE these too are JSON files. They are as follows:
 
 1. Master parameter file
 2. Network parameter file
@@ -42,4 +42,17 @@ A detailed description of the setup and configuration of the Parameter files is 
 
 ### Execution of functions
 
-Apollo in CATE comes equipped with the main simulator tool and five utility tools.
+Apollo in CATE has the main simulator tool and five utility tools.
+
+#### Apollo simulator
+
+This is the main simulator tool named Apollo now fully integrated into CATE. Users can pass the instruction to execute the simulator by using either `--simulator` or `-sim`. The main Master parameter file has to be passed into CATE along with the function.
+
+Function execution:
+To execute the Apollo simulator function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -sim parameters.json` or `./CATE --simulator master_parameters.json`
+
+#### Utility function
+
+As stated Apollo comes equipped with five utility functions. Let's look at what they are and how they can be executed.
