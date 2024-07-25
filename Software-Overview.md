@@ -1,5 +1,7 @@
 **In this section, we will look at how the end-user can interact with CATE and the different functions currently available.**
 
+_CATE now comes equipped with its viral simulation tool called **APOLLO**, the documentation on [Apollo is provided here](https://github.com/theLongLab/CATE/wiki/Apollo)._
+
 _Each function will be explained further in its separate section in [How to use](https://github.com/theLongLab/CATE/wiki/How-to-use)._
 
 ## User interaction
