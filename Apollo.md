@@ -56,3 +56,21 @@ To execute the Apollo simulator function we pass the argument below followed by 
 #### Utility functions
 
 As stated Apollo comes equipped with five utility functions. Let's look at what they are and how they can be executed.
+
+##### Haplotype retriever
+
+Retrieves unique sequence configurations complete with the tissue, generation, sequence configuration, and frequency. The haplotype retriever also provides information on virion sequences that became parents, progeny that survived till the end of the generation, and all sequences.
+
+Function execution:
+To execute the Apollo haplotype retriever function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -hr master_parameters.json` or `./CATE --hapretrieve master_parameters.json`
+
+##### Pedigree retriever
+
+The pedigree retriever maps the parental relationships of a given sequence within a given host’s tissue from a given generation. It provides the pedigree of all sequences found in the given generation of the host’s tissues. The pedigree is traced for each sequence till the initial ancestral genomes are identified.
+
+Function execution:
+To execute the Apollo pedigree retriever function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -pedr master_parameters.json` or `./CATE --pedretrieve master_parameters.json`
