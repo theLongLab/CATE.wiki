@@ -40,7 +40,7 @@ Apollo requires four different types of parameter files to function, allowing th
 
 A detailed description of the setup and configuration of the Parameter files is available in Apollo's user manual.
 
-### How to use
+### Function execution
 
 Apollo in CATE has the main simulator tool and five utility tools. The following text provides only an overview of function execution. Please read the user manual for a detailed understanding of function execution.
 
