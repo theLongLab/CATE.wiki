@@ -101,3 +101,11 @@ Function execution:
 To execute the Apollo recombination hotspots to JSON function we pass the argument below followed by the location of the master_parameters.json file.
 
 `./CATE -r2j master_parameters.json` or `./CATE --recom2json master_parameters.json`
+
+***
+
+## About
+
+![Apollo-banner](https://github.com/user-attachments/assets/601204e7-f715-445b-86c5-cd6ae710e94a)
+
+Apollo represents a revolution in epidemic modeling, offering researchers a versatile and powerful tool to explore, analyze, and anticipate various epidemic scenarios with unprecedented speed and accuracy at individual virion resolution.
