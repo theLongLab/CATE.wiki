@@ -106,6 +106,6 @@ To execute the Apollo recombination hotspots to JSON function we pass the argume
 
 ## About
 
-![Apollo-banner](https://github.com/user-attachments/assets/601204e7-f715-445b-86c5-cd6ae710e94a)
+![Apollo-banner](https://github.com/user-attachments/assets/b6e14e02-021b-4ec8-b83f-ba1c51e102c7)
 
 Apollo represents a revolution in epidemic modeling, offering researchers a versatile and powerful tool to explore, analyze, and anticipate various epidemic scenarios with unprecedented speed and accuracy at individual virion resolution.
