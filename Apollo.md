@@ -74,3 +74,30 @@ Function execution:
 To execute the Apollo pedigree retriever function we pass the argument below followed by the location of the master_parameters.json file.
 
 `./CATE -pedr master_parameters.json` or `./CATE --pedretrieve master_parameters.json`
+
+##### Segregating sites matcher
+
+In an individual, identifies a given set of query sequences by alignment to simulated sequences by the given degree of matching segregating sites. For each matched sequence a summary of matched sequence completed with the percentage matched, mismatched bases if any and their occurrences in generation and tissue are provided.
+
+Function execution:
+To execute the Apollo segregating sites matcher function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -segm master_parameters.json` or `./CATE --segmatch master_parameters.json`
+
+##### Base substitution model to JSON
+
+Converts the base substitution *.csv to Apollo’s JSON format.
+
+Function execution:
+To execute the Apollo base substitution model to JSON function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -s2j master_parameters.json` or `./CATE --site2json master_parameters.json`
+
+##### Recombination hotspots to JSON
+
+Converts the recombination hotspots *.csv to Apollo’s JSON format.
+
+Function execution:
+To execute the Apollo recombination hotspots to JSON function we pass the argument below followed by the location of the master_parameters.json file.
+
+`./CATE -r2j master_parameters.json` or `./CATE --recom2json master_parameters.json`
