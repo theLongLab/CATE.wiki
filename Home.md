@@ -19,6 +19,7 @@ To learn more about how you can use CATE in your workflow please read through ou
 1. [Requirements](https://github.com/theLongLab/CATE/wiki/Requirements)
 1. [Installation](https://github.com/theLongLab/CATE/wiki/Installation)
 1. [How to use](https://github.com/theLongLab/CATE/wiki/How-to-use)
+1. [Apollo](https://github.com/theLongLab/CATE/wiki/Apollo)
 1. [Citation](https://github.com/theLongLab/CATE/wiki/Citation)
 
 ***
