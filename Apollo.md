@@ -38,7 +38,7 @@ Apollo requires four different types of parameter files to function, allowing th
 3. Host parameter file
 4. Sequence parameter file
 
-A detailed description of the setup and configuration of the Parameter files is available in Apollo's user manual.
+A detailed description of the setup and configuration of the Parameter files is available in Apollo's user manual. A sample set of the parameter files is available in [CATE's GitHub repository](https://github.com/theLongLab/CATE/tree/main/parameters_Apollo).
 
 ### Function execution
 
