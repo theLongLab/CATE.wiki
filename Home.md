@@ -23,6 +23,7 @@ CATE is also equipped with Apollo (linked below). Apollo is a virion resolution 
 1. [How to use](https://github.com/theLongLab/CATE/wiki/How-to-use)
 1. [Apollo](https://github.com/theLongLab/CATE/wiki/Apollo)
 1. [Citation](https://github.com/theLongLab/CATE/wiki/Citation)
+1. [Contact](https://github.com/theLongLab/CATE/wiki/Contact)
 
 ***
 
