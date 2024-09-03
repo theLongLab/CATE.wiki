@@ -9,7 +9,7 @@ CATE boldly claims this guarantee of speed and resource efficiency through its u
 
 To learn more about how you can use CATE in your workflow please read through our Wiki and if you want to know about the framework that CATE implements please read our [published journal article](https://doi.org/10.1111/2041-210X.14168).
 
-CATE is also equipped with Apollo (linked below). Apollo is a virion resolution within-host viral simulator. It utilizes our large-scale data processing innovations that power CATE to conduct robust, intricate simulations.
+CATE is also equipped with Apollo. Apollo is a virion resolution within-host viral simulator. It utilizes our large-scale data processing innovations that power CATE to conduct robust, intricate simulations.
 
 ***
 
