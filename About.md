@@ -11,7 +11,7 @@ CATE is a fast and scalable CUDA implementation to conduct highly parallelized e
 
 ***
 
-CATE now comes with **Apollo**. A powerful within-host viral simulator that spans across five hierarchies from population level dynamics to viral genomes. Built on the foundation of CATE Apollo benefits from all the large scale parallel processing advantages provided by the CATE architecture.
+CATE now comes with **Apollo**. A powerful within-host viral simulator that spans across five hierarchies from population-level dynamics to viral genomes. Based on CATE's foundation, Apollo benefits from all the large-scale parallel processing advantages the CATE architecture provides.
 
 ***
 
