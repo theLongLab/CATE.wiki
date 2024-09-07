@@ -21,7 +21,7 @@ To install CATE using the [Anaconda package](https://anaconda.org/deshan_CATE/ca
 ### Test run
 
 Try running the executable by typing the following (this will print the help menu):\
-`./CATE -h`
+`CATE -h`
 
 ## On device installation via GitHub
 
