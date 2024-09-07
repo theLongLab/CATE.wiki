@@ -2,13 +2,13 @@
 
 CATE can be used on device or online using Google Colab.
 
-### CATE on Google Colab
+## CATE on Google Colab
 
 To use CATE online via Google Colab please use the link: [CATE on Colab](https://colab.research.google.com/drive/1p8I2umE1U2gEB95eKwg0-fdtOLbgR13-?usp=sharing).
 
 __Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
 
-### Installing CATE via Anaconda
+## Installing CATE via Anaconda
 
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/version.svg)](https://anaconda.org/deshan_cate/cate)
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/latest_release_date.svg)](https://anaconda.org/deshan_cate/cate)
@@ -18,7 +18,12 @@ To install CATE using the [Anaconda package](https://anaconda.org/deshan_CATE/ca
 
 `conda install deshan_cate::cate`
 
-### On device installation
+### Test run
+
+Try running the executable by typing the following (this will print the help menu):\
+`./CATE -h`
+
+## On device installation
 
 To install CATE as is you will have to download the code from our [GitHub repository](https://github.com/theLongLab/CATE) and compile it on-site.
 
