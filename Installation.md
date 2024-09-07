@@ -14,18 +14,9 @@ __Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/latest_release_date.svg)](https://anaconda.org/deshan_cate/cate)
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/platforms.svg)](https://anaconda.org/deshan_cate/cate)
 
-CATE is available on [Anaconda](https://anaconda.org/deshan_CATE/cate). If you are on an HPC running SLURM make sure to load the following modules before installing CATE via Anaconda.
-
-Load the GCC compiler or higher:\
-`module load gcc/10.2.0`
-
-Load the NVCC compiler or higher:\
-`module load cuda/11.3.0`
-
-In certain instances, the GCC module will not be required to be loaded and only loading the CUDA module is sufficient. The Anaconda installer is designed to install the CUDA Toolkit if required.
+To install CATE using the [Anaconda package](https://anaconda.org/deshan_CATE/cate) execute the following command.
 
 `conda install deshan_cate::cate`
-
 
 ### On device installation
 
