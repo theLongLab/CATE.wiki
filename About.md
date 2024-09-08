@@ -1,4 +1,4 @@
-![CATE_about](https://github.com/user-attachments/assets/d097a16f-fc39-4481-af30-43d8d696e74f)
+![CATE_about](https://github.com/user-attachments/assets/99129f68-3f07-4357-942b-03f1bb9be023)
 
 ***
 
