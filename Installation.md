@@ -40,7 +40,6 @@ Navigate into the downloaded folder:\
 ### Load the modules
 
 _In some instances you will have to have both the GCC and NVCC compilers loaded,_
-\
 _usually having the nvcc compiler loaded is sufficient._
 
 Load the GCC compiler:\
