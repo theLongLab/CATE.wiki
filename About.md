@@ -1,4 +1,4 @@
-![Plate](https://user-images.githubusercontent.com/55466094/235329514-abf5db81-b1de-4aae-a691-e2a1f1cc34ee.png)
+![CATE_about](https://github.com/user-attachments/assets/d097a16f-fc39-4481-af30-43d8d696e74f)
 
 ***
 
