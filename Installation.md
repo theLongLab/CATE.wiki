@@ -1,5 +1,7 @@
 **In this section we will look at how to install CATE**
 
+![C/C++ CUDA CI](https://github.com/theLongLab/CATE/actions/workflows/c-cpp.yml/badge.svg)
+
 CATE can be used on-device or online using Google Colab.
 
 ## CATE on Google Colab
