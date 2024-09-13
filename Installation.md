@@ -6,6 +6,8 @@ CATE can be used on-device or online using Google Colab.
 
 ## CATE on Google Colab
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/theLongLab/CATE/blob/main/Colab_CATE/CATE_on_Colab.ipynb)
+
 To use CATE online via Google Colab please use the link: [CATE on Colab](https://colab.research.google.com/drive/1p8I2umE1U2gEB95eKwg0-fdtOLbgR13-?usp=sharing).
 
 __Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
