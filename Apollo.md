@@ -104,6 +104,13 @@ To execute the Apollo recombination hotspots to JSON function we pass the argume
 
 ***
 
+## How to use
+
+A detailed user manual describing how to use CATE is provided below:
+
+[Apollo's user manual](https://github.com/theLongLab/CATE/blob/main/Apollo_User_Manual/Apollo_User_Manual.pdf).
+
+***
 ## About
 
 ![Apollo-banner](https://github.com/user-attachments/assets/b6e14e02-021b-4ec8-b83f-ba1c51e102c7)
