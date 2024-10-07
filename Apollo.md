@@ -21,7 +21,7 @@ As shown above, Apollo begins at the population level with the generation of con
 
 ***
 
-## Overview
+## Software Overview
 
 Apollo is provided as part of the CATE software framework. In addition to the main simulator function, it comes equipped with its own five utility tools intended to assist with the downstream analysis of the resultant simulations.
 
