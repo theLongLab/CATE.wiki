@@ -1,3 +1,5 @@
+### CATE 
+
 **CATE** has been successfully published in the journal *Methods in Ecology and Evolution (MEE)*. If you find this framework or the software solution useful in your analyses, please CITE the published article available in [MEE, CATE: A fast and scalable CUDA implementation to conduct highly parallelized evolutionary tests on large scale genomic data](https://doi.org/10.1111/2041-210X.14168).
 
 The details of the citations are listed below:
@@ -14,6 +16,8 @@ Citation of the code can be done via the Zenodo link below:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7987769.svg)](https://doi.org/10.5281/zenodo.7987769)
 
 ---
+
+### Apollo 
 
 **Apollo** is currently being submitted for review. Its preprint is available on *bioRxiv* and the citation details are as follows:
 
