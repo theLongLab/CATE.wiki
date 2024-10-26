@@ -26,3 +26,7 @@ Deshan Perera, Evan Li, Frank van der Meer, Tarah Lynch, John Gill, Deirdre L Ch
 bioRxiv 2024.10.07.617101; [doi: https://doi.org/10.1101/2024.10.07.617101](https://doi.org/10.1101/2024.10.07.617101)
 
 [![Static Badge](https://img.shields.io/badge/preprint-bioRxiv-black?labelColor=black&color=%23bc2232)](https://doi.org/10.1101/2024.10.07.617101)
+
+To cite CATE's code with Apollo's integration please cite the Zenodo release:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13917864.svg)](https://doi.org/10.5281/zenodo.13917864)
