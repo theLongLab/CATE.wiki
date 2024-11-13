@@ -19,4 +19,4 @@ CATE now comes with **Apollo**. A powerful within-host viral simulator that span
 
 ***
 
-CATE has been developed at [Long Lab](https://github.com/theLongLab) at the University of Calgary.
+CATE and its encompassing developments have been developed at the University of Calgary's [Long Lab](https://github.com/theLongLab).
