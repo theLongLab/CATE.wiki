@@ -6,7 +6,7 @@
 
 CATE stands for **C**UDA **A**ccelerated **T**esting of **E**volution.   
 
-CATE is a fast and scalable CUDA implementation to conduct highly parallelized evolutionary tests on large-scale genomic data. It written in the programming languages of C, C++, and NVIDIA's CUDA and has been validated via the 1000 Genomes Project, 1001 Genomes Project, and GISAID COVID-19 datasets.
+CATE is a fast and scalable CUDA implementation that conducts highly parallelized evolutionary tests on large-scale genomic data. It is written in the programming languages of C, C++, and NVIDIA's CUDA and has been validated via the 1000 Genomes Project, 1001 Genomes Project, and GISAID COVID-19 datasets.
 
 ***
 # Apollo
@@ -19,4 +19,4 @@ CATE now comes with **Apollo**. A powerful within-host viral simulator that span
 
 ***
 
-CATE and its encompassing developments have been developed at the University of Calgary's [Long Lab](https://github.com/theLongLab).
+CATE and its encompassing products have been developed at the University of Calgary's [Long Lab](https://github.com/theLongLab).
