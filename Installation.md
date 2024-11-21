@@ -2,7 +2,7 @@
 
 ![C/C++ CUDA CI](https://github.com/theLongLab/CATE/actions/workflows/c-cpp.yml/badge.svg)
 
-CATE can be used on-device or online using Google Colab.
+CATE can be used on-device (installation time usually less than 5 minutes) or online using Google Colab.
 
 ## CATE on Google Colab
 
