@@ -22,6 +22,10 @@ To install CATE using the [Anaconda package](https://anaconda.org/deshan_CATE/ca
 
 `conda install deshan_cate::cate`
 
+**To note:** The conda install, by default, will not install the latest gcc compiler for system stability reasons. _If you get a libgcc error_, please use the command below to install conda's libgcc and run the above CATE install.
+
+`conda install -c conda-forge libgcc`
+
 ### Test run
 
 Try running the executable by typing the following (this will print the help menu):\
