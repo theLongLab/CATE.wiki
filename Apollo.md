@@ -110,6 +110,12 @@ A detailed user manual describing how to use CATE is provided below:
 
 [Apollo's user manual](https://github.com/theLongLab/CATE/blob/main/Apollo_User_Manual/Apollo_User_Manual.pdf)
 
+Apollo also comes with a video tutorial, you can either download and watch using the GitHub repo's version or watch online via Vimeo:. The links to both are below:
+
+[GitHub repo tutorial](https://github.com/theLongLab/CATE/blob/main/Apollo_User_Manual/Apollo_video_tutorial.mp4)
+
+[Vimeo link](https://vimeo.com/1079571253/571b3b6fd3)
+
 ***
 ## About
 
