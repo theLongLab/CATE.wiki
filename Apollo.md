@@ -31,18 +31,18 @@ A key **improvement** of Apollo over CATE is that it can use multiple NVIDIA CUD
 
 ### Parameter files
 
-Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. Consistent with CATE these too are JSON files. They are as follows:
+Apollo requires four different types of parameter files to function, allowing the user to configure the simulation across the five different hierarchies. Consistent with CATE, these too are JSON files. They are as follows:
 
 1. Master parameter file
 2. Network parameter file
 3. Host parameter file
 4. Sequence parameter file
 
-A detailed description of the setup and configuration of the Parameter files is available in Apollo's user manual. A sample set of the parameter files is available in [CATE's GitHub repository](https://github.com/theLongLab/CATE/tree/main/parameters_Apollo).
+Apollo's user manual provides a detailed description of the setup and configuration of the Parameter files. A sample set of the parameter files is also available in [CATE's GitHub repository](https://github.com/theLongLab/CATE/tree/main/default_Parameter_Files_Apollo).
 
 ### Function execution
 
-Apollo in CATE has the main simulator tool and five utility tools. The following text provides only an overview of function execution. Please read the user manual for a detailed understanding of function execution.
+Apollo in CATE has the main simulator tool and five utility tools. The following text provides only an overview of function execution. For a detailed understanding, please read the user manual.
 
 #### Apollo simulator
 
@@ -55,14 +55,14 @@ To execute the Apollo simulator function we pass the argument below followed by 
 
 #### Utility functions
 
-As stated Apollo comes equipped with five utility functions. Let's look at what they are and how they can be executed.
+As stated, Apollo comes equipped with five utility functions. Let's look at what they are and how they can be executed.
 
 ##### Haplotype retriever
 
 Retrieves unique sequence configurations complete with the tissue, generation, sequence configuration, and frequency. The haplotype retriever also provides information on virion sequences that became parents, progeny that survived till the end of the generation, and all sequences.
 
 Function execution:
-To execute the Apollo haplotype retriever function we pass the argument below followed by the location of the master_parameters.json file.
+To execute the Apollo haplotype retriever function, we pass the argument below, followed by the location of the master_parameters.json file.
 
 `./CATE -hr master_parameters.json` or `./CATE --hapretrieve master_parameters.json`
 
@@ -71,16 +71,16 @@ To execute the Apollo haplotype retriever function we pass the argument below fo
 The pedigree retriever maps the parental relationships of a given sequence within a given host’s tissue from a given generation. It provides the pedigree of all sequences found in the given generation of the host’s tissues. The pedigree is traced for each sequence till the initial ancestral genomes are identified.
 
 Function execution:
-To execute the Apollo pedigree retriever function we pass the argument below followed by the location of the master_parameters.json file.
+To execute the Apollo pedigree retriever function, we pass the argument below, followed by the location of the master_parameters.json file.
 
 `./CATE -pedr master_parameters.json` or `./CATE --pedretrieve master_parameters.json`
 
 ##### Segregating sites matcher
 
-In an individual, identifies a given set of query sequences by alignment to simulated sequences by the given degree of matching segregating sites. For each matched sequence a summary of matched sequence completed with the percentage matched, mismatched bases if any and their occurrences in generation and tissue are provided.
+In an individual, a given set of query sequences is matched by alignment to simulated sequences by the given degree of matching segregating sites. For each matched sequence, a summary of the matched sequence, complete with the percentage matched, mismatched bases, if any, and their occurrences in generation and tissue, is provided.
 
 Function execution:
-To execute the Apollo segregating sites matcher function we pass the argument below followed by the location of the master_parameters.json file.
+To execute the Apollo segregating sites matcher function, we pass the argument below,w followed by the location of the master_parameters.json file.
 
 `./CATE -segm master_parameters.json` or `./CATE --segmatch master_parameters.json`
 
@@ -89,7 +89,7 @@ To execute the Apollo segregating sites matcher function we pass the argument be
 Converts the base substitution *.csv to Apollo’s JSON format.
 
 Function execution:
-To execute the Apollo base substitution model to JSON function we pass the argument below followed by the location of the master_parameters.json file.
+To execute the Apollo base substitution model to JSON function, we pass the argument below, followed by the location of the master_parameters.json file.
 
 `./CATE -s2j master_parameters.json` or `./CATE --site2json master_parameters.json`
 
@@ -98,7 +98,7 @@ To execute the Apollo base substitution model to JSON function we pass the argum
 Converts the recombination hotspots *.csv to Apollo’s JSON format.
 
 Function execution:
-To execute the Apollo recombination hotspots to JSON function we pass the argument below followed by the location of the master_parameters.json file.
+To execute the Apollo recombination hotspots to JSON function we pass the argument below, followed by the location of the master_parameters.json file.
 
 `./CATE -r2j master_parameters.json` or `./CATE --recom2json master_parameters.json`
 
