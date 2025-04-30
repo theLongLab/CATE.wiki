@@ -17,6 +17,8 @@ __Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/version.svg)](https://anaconda.org/deshan_cate/cate)
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/latest_release_date.svg)](https://anaconda.org/deshan_cate/cate)
 [![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/platforms.svg)](https://anaconda.org/deshan_cate/cate)
+[![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/license.svg)](https://anaconda.org/deshan_cate/cate)
+[![Anaconda-Server Badge](https://anaconda.org/deshan_cate/cate/badges/downloads.svg)](https://anaconda.org/deshan_cate/cate)
 
 To install CATE using the [Anaconda package](https://anaconda.org/deshan_CATE/cate) execute the following command.
 
