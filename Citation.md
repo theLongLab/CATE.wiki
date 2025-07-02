@@ -19,14 +19,15 @@ Citation of the code can be done via the Zenodo link below:
 
 ### Apollo 
 
-**Apollo** is currently being submitted for review. Its preprint is available on *bioRxiv* and the citation details are as follows:
+**Apollo** has been successfully published in Nature Communications. The citation details are below.
 
-Apollo: A comprehensive GPU-powered within-host simulator for viral evolution and infection dynamics across population, tissue, and cell
-Deshan Perera, Evan Li, Frank van der Meer, Tarah Lynch, John Gill, Deirdre L Church, Christian D. Huber, Guido van Marle, Alexander Platt, Quan Long
-bioRxiv 2024.10.07.617101; [doi: https://doi.org/10.1101/2024.10.07.617101](https://doi.org/10.1101/2024.10.07.617101)
+Perera, D., Li, E., Gordon, P.M., van der Meer, F., Lynch, T., Gill, J., Church, D.L., de Koning, A.P.J., Huber, C.D., van Marle, G., Platt, A., Long, Q., 2025.
+Apollo: a comprehensive GPU-powered within-host simulator for viral evolution and infection dynamics across population, tissue, and cell. 
+Nature Communications 2025 16:1 16, 1–17.
+[https://doi.org/10.1038/s41467-025-60988-8](https://doi.org/10.1038/s41467-025-60988-8)
 
-[![Static Badge](https://img.shields.io/badge/preprint-bioRxiv-black?labelColor=black&color=%23bc2232)](https://doi.org/10.1101/2024.10.07.617101)
+[![Static Badge](https://img.shields.io/badge/DOI-Nature_Communications-e53b2e)](https://doi.org/10.1038/s41467-025-60988-8)
 
-To cite CATE's code with Apollo's integration please cite the Zenodo release:
+To cite CATE's code with Apollo's integration, please cite the Zenodo release:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15515468.svg)](https://doi.org/10.5281/zenodo.15515468)
