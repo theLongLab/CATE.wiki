@@ -2,7 +2,7 @@
 
 ![C/C++ CUDA CI](https://github.com/theLongLab/CATE/actions/workflows/c-cpp.yml/badge.svg)
 
-CATE can be used on-device (installation time usually less than 5 minutes) or online using Google Colab.
+CATE can be used on-device (installation time usually less than 5 minutes) or online using Google Colab or NVIDIA Launchables.
 
 ## CATE on Google Colab
 
@@ -11,6 +11,12 @@ CATE can be used on-device (installation time usually less than 5 minutes) or on
 To use CATE online via Google Colab please use the link: [CATE on Colab](https://colab.research.google.com/drive/1p8I2umE1U2gEB95eKwg0-fdtOLbgR13-?usp=sharing).
 
 __Please note to use a Colab session with a CUDA-enabled GPU (E.g. T4 GPU).__
+
+## CATE on NVIDIA Launchables
+
+To use CATE online via NVIDIA Launchables please use the link: [CATE on NVIDIA Launchables](https://brev.nvidia.com/launchable/deploy?launchableID=env-35fDI20oNdPrIRZQyZXwF5IkDIz), or click the badge below:
+
+[![ Click here to deploy.](https://brev-assets.s3.us-west-1.amazonaws.com/nv-lb-dark.svg)](https://brev.nvidia.com/launchable/deploy?launchableID=env-35fDI20oNdPrIRZQyZXwF5IkDIz)
 
 ## On device installation via Anaconda
 
