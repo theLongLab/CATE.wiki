@@ -9,7 +9,7 @@ CATE is equipped to conduct evolutionary tests on expansive phased variant call 
 
 CATE boldly claims this guarantee of speed and resource efficiency through its unique segmented file structure and its scalable algorithmic implementations. They are designed to be optimized for GPU-level parallelization with adaptability for CPU and SSD technologies.
 
-To learn more about how to use CATE in your workflow, please read through our Wiki. If you would like to know more about the framework that CATE implements, refer to our [published journal article](https://doi.org/10.1111/2041-210X.14168).
+To learn more about how to use CATE in your workflow, please read through our Wiki. If you would like to know more about the framework that CATE implements, refer to our [MEE journal article](https://doi.org/10.1111/2041-210X.14168).
 
 CATE now comes equipped with Apollo. Apollo is a virion resolution within-host viral simulator. It utilizes our large-scale data processing innovations that power CATE to conduct robust, intricate simulations. To know more, read our section on Apollo at the link below and our [Nature Communications article](https://doi.org/10.1038/s41467-025-60988-8).
 
