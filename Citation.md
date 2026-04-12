@@ -31,3 +31,12 @@ Nature Communications 2025 16:1 16, 1–17.
 To cite CATE's code with Apollo's integration, please cite the Zenodo release:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15515468.svg)](https://doi.org/10.5281/zenodo.15515468)
+
+---
+
+CATE has been submitted to the Stanford Digital Repository:
+
+[![Static Badge](https://img.shields.io/badge/Stanford_Digital_Repository-DOI?logoColor=%238f1414&label=DOI&labelColor=%235d5d5d&color=%238f1414)
+](https://doi.org/10.25740/pn823sb3191)
+
+It is also featured in the [OpenSource@Stanford Project Registry](https://opensource.stanford.edu/projects-registry).
